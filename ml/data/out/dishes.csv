@@ -1,0 +1,859 @@
+id,restaurant_id,swiggy_item_id,name,price,is_veg,is_jain,cuisine,category,tags,spicy,popularity
+r001_d00,r001,9000000,Chicken Biryani,220,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,2.5129405346701974
+r001_d01,r001,9000001,Mutton Biryani,270,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.47965824462403944
+r001_d02,r001,9000002,Veg Biryani,165,1,0,north_indian,biryani,biryani|north_indian|rice,0,2.692733259467654
+r001_d03,r001,9000003,Paneer Butter Masala,210,1,0,north_indian,curry,curry|north_indian|paneer,0,0.8978865742378869
+r001_d04,r001,9000004,Dal Makhani,150,1,0,north_indian,curry,curry|dal|north_indian,0,2.403357157013576
+r001_d05,r001,9000005,Butter Chicken,270,0,0,north_indian,curry,curry|north_indian,0,2.3238588354571785
+r001_d06,r001,9000006,Kadhai Paneer,195,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.4710788994864352
+r001_d07,r001,9000007,Chole Kulche,170,1,0,north_indian,street,chole|north_indian|street,0,0.9969315971679118
+r001_d08,r001,9000008,Veg Thali,180,1,0,north_indian,thali,north_indian|thali,0,1.2245148555640397
+r001_d09,r001,9000009,Chicken Thali,220,0,0,north_indian,thali,north_indian|thali,0,1.0558550832974627
+r001_d10,r001,9000010,Rajma Chawal,140,1,0,north_indian,rice,comfort|north_indian|rice,0,0.29226239692674044
+r001_d11,r001,9000011,Aloo Paratha,90,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.6029396548274955
+r001_d12,r001,9000012,Paneer Paratha,125,1,0,north_indian,paratha,north_indian|paneer|paratha,0,0.5904375420955581
+r001_d13,r001,9000013,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,1.7324585475430585
+r001_d14,r001,9000014,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,1.0185488269114018
+r001_d15,r001,9000015,Chicken Tikka,215,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,1.3405882530812858
+r001_d16,r001,9000016,Paneer Tikka,210,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,0.8215160069911411
+r001_d17,r001,9000017,Jeera Rice,110,1,1,north_indian,rice,jain|north_indian|rice,0,1.381084779119726
+r001_d18,r001,9000018,Mix Veg,170,1,1,north_indian,curry,curry|jain|north_indian,0,0.9114637934903508
+r001_d19,r001,9000019,Lassi,80,1,0,north_indian,drink,drink|north_indian,0,0.8743143584556529
+r001_d20,r001,9000020,Gulab Jamun,60,1,0,north_indian,dessert,dessert|north_indian,0,1.1117596329814436
+r001_d21,r001,9000021,Egg Curry,140,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,1.055794821914813
+r001_d22,r001,9000022,Paneer Kathi Roll,140,1,0,rolls,roll,paneer|roll|rolls,0,4.528924175873409
+r001_d23,r001,9000023,Paneer Tikka Wrap,170,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.5993281444976397
+r001_d24,r001,9000024,Chicken Kathi Roll,165,0,0,rolls,roll,roll|rolls,0,0.4155862100617466
+r001_d25,r001,9000025,Egg Roll,100,0,0,rolls,roll,egg|roll|rolls,0,1.2084795535527706
+r001_d26,r001,9000026,Double Egg Chicken Roll,165,0,0,rolls,roll,egg|roll|rolls,0,0.6456806142484962
+r001_d27,r001,9000027,Aloo Tikki Roll,100,1,1,rolls,roll,jain|roll|rolls,0,0.27571889798286037
+r001_d28,r001,9000028,Mushroom Roll,135,1,0,rolls,roll,roll|rolls,0,0.5286394507294965
+r001_d29,r001,9000029,Mutton Seekh Roll,225,0,0,rolls,roll,roll|rolls|spicy,1,3.7683045407142624
+r002_d00,r002,9000100,Veg Momos (8 pcs),110,1,0,momos,momos,momos|steamed,0,0.9450121139729768
+r002_d01,r002,9000101,Chicken Momos (8 pcs),155,0,0,momos,momos,momos|steamed,0,0.41468870558996757
+r002_d02,r002,9000102,Paneer Momos (8 pcs),125,1,0,momos,momos,momos|paneer,0,0.4618784356770103
+r002_d03,r002,9000103,Fried Veg Momos,130,1,0,momos,momos,fried|momos,0,3.010626260219108
+r002_d04,r002,9000104,Tandoori Momos,155,0,0,momos,momos,momos|spicy|tandoor,1,0.4951274982807224
+r002_d05,r002,9000105,Kurkure Momos,145,1,0,momos,momos,fried|momos,0,1.2274432292877955
+r002_d06,r002,9000106,Veg Thukpa,145,1,0,momos,soup,momos|noodles|soup,0,0.553156537964238
+r002_d07,r002,9000107,Chicken Thukpa,150,0,0,momos,soup,momos|noodles|soup,0,1.5942486280269874
+r002_d08,r002,9000108,Chilli Momos,140,1,0,momos,momos,chinese|momos|spicy,1,0.7979625258377493
+r002_d09,r002,9000109,Hot Lemon Tea,40,1,0,momos,drink,drink|momos,0,0.4382623895722227
+r002_d10,r002,9000110,Veg Hakka Noodles,120,1,0,chinese,noodles,chinese|noodles,0,0.8522865401146501
+r002_d11,r002,9000111,Chicken Hakka Noodles,150,0,0,chinese,noodles,chinese|noodles,0,0.7166294835512358
+r002_d12,r002,9000112,Veg Fried Rice,135,1,0,chinese,rice,chinese|rice,0,1.83607380591768
+r002_d13,r002,9000113,Chicken Fried Rice,160,0,0,chinese,rice,chinese|rice,0,1.2349788507561745
+r002_d14,r002,9000114,Chilli Paneer,195,1,0,chinese,paneer,chinese|paneer|spicy,1,1.0000506371368652
+r002_d15,r002,9000115,Chilli Chicken,235,0,0,chinese,spicy,chinese|spicy,1,1.209124515725476
+r002_d16,r002,9000116,Veg Manchurian,150,1,0,chinese,chinese,chinese,0,5.411088737330561
+r002_d17,r002,9000117,Schezwan Noodles,145,1,0,chinese,noodles,chinese|noodles|spicy,1,2.570275114149705
+r002_d18,r002,9000118,Spring Rolls,120,1,0,chinese,snack,chinese|snack,0,0.6326522816753214
+r002_d19,r002,9000119,Honey Chilli Potato,150,1,0,chinese,snack,chinese|snack,0,1.1696383870557534
+r002_d20,r002,9000120,Hot and Sour Soup,95,1,0,chinese,soup,chinese|soup|spicy,1,2.043544442176161
+r002_d21,r002,9000121,Veg Momos (8 pcs) Combo,135,1,0,momos,momos,momos|steamed,0,1.3338720682531815
+r002_d22,r002,9000122,Chicken Momos (8 pcs) Combo,165,0,0,momos,momos,momos|steamed,0,1.7444914646886636
+r002_d23,r002,9000123,Paneer Momos (8 pcs) Combo,190,1,0,momos,momos,momos|paneer,0,0.5136267674533739
+r002_d24,r002,9000124,Fried Veg Momos Combo,175,1,0,momos,momos,fried|momos,0,1.1714359718336533
+r002_d25,r002,9000125,Tandoori Momos Combo,225,0,0,momos,momos,momos|spicy|tandoor,1,0.8392029459478864
+r002_d26,r002,9000126,Kurkure Momos Combo,170,1,0,momos,momos,fried|momos,0,0.8596874148385972
+r002_d27,r002,9000127,Veg Thukpa Combo,175,1,0,momos,soup,momos|noodles|soup,0,2.417889818127188
+r002_d28,r002,9000128,Chicken Thukpa Combo,205,0,0,momos,soup,momos|noodles|soup,0,0.8675256857152387
+r002_d29,r002,9000129,Chilli Momos Combo,200,1,0,momos,momos,chinese|momos|spicy,1,1.1943431796460908
+r003_d00,r003,9000200,Paneer Kathi Roll,135,1,0,rolls,roll,paneer|roll|rolls,0,0.39839279313747444
+r003_d01,r003,9000201,Paneer Tikka Wrap,160,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.8210960918965328
+r003_d02,r003,9000202,Chicken Kathi Roll,150,0,0,rolls,roll,roll|rolls,0,0.5316663721281639
+r003_d03,r003,9000203,Egg Roll,90,0,0,rolls,roll,egg|roll|rolls,0,2.1815306355384756
+r003_d04,r003,9000204,Double Egg Chicken Roll,205,0,0,rolls,roll,egg|roll|rolls,0,2.8274831318577744
+r003_d05,r003,9000205,Aloo Tikki Roll,90,1,1,rolls,roll,jain|roll|rolls,0,1.301414835106244
+r003_d06,r003,9000206,Mushroom Roll,145,1,0,rolls,roll,roll|rolls,0,1.3013418120164169
+r003_d07,r003,9000207,Mutton Seekh Roll,220,0,0,rolls,roll,roll|rolls|spicy,1,0.8369904886972689
+r003_d08,r003,9000208,Veg Seekh Roll,125,1,0,rolls,roll,roll|rolls,0,0.658063206354791
+r003_d09,r003,9000209,Chilli Paneer Roll,165,1,0,rolls,roll,chinese|paneer|roll|rolls|spicy,1,0.49313013519037474
+r003_d10,r003,9000210,Masala Fries,85,1,0,rolls,side,rolls|side|snack,0,0.8919094772075074
+r003_d11,r003,9000211,Cold Coffee,95,1,0,rolls,drink,coffee|drink|rolls,0,1.5691301060705427
+r003_d12,r003,9000212,Coke,45,1,0,rolls,drink,drink|rolls,0,1.5503253539577093
+r003_d13,r003,9000213,Veg Hakka Noodles,145,1,0,chinese,noodles,chinese|noodles,0,0.9606242900506983
+r003_d14,r003,9000214,Chicken Hakka Noodles,180,0,0,chinese,noodles,chinese|noodles,0,0.7327373923909855
+r003_d15,r003,9000215,Veg Fried Rice,135,1,0,chinese,rice,chinese|rice,0,1.4659746136065233
+r003_d16,r003,9000216,Chicken Fried Rice,175,0,0,chinese,rice,chinese|rice,0,0.5443132232094152
+r003_d17,r003,9000217,Chilli Paneer,185,1,0,chinese,paneer,chinese|paneer|spicy,1,0.48193979005691134
+r003_d18,r003,9000218,Chilli Chicken,195,0,0,chinese,spicy,chinese|spicy,1,1.2058752875073633
+r003_d19,r003,9000219,Veg Manchurian,165,1,0,chinese,chinese,chinese,0,1.4408840997244041
+r003_d20,r003,9000220,Schezwan Noodles,150,1,0,chinese,noodles,chinese|noodles|spicy,1,1.20035823020877
+r003_d21,r003,9000221,Spring Rolls,130,1,0,chinese,snack,chinese|snack,0,1.2818882307861237
+r003_d22,r003,9000222,Honey Chilli Potato,155,1,0,chinese,snack,chinese|snack,0,0.28998010375899297
+r003_d23,r003,9000223,Hot and Sour Soup,115,1,0,chinese,soup,chinese|soup|spicy,1,1.4255301700366436
+r003_d24,r003,9000224,Paneer Kathi Roll Combo,165,1,0,rolls,roll,paneer|roll|rolls,0,2.424364501557745
+r003_d25,r003,9000225,Paneer Tikka Wrap Combo,215,1,0,rolls,roll,paneer|roll|rolls|spicy,1,1.6618814954360002
+r003_d26,r003,9000226,Chicken Kathi Roll Combo,210,0,0,rolls,roll,roll|rolls,0,1.6294755490214285
+r003_d27,r003,9000227,Egg Roll Combo,130,0,0,rolls,roll,egg|roll|rolls,0,1.1499596008728343
+r003_d28,r003,9000228,Double Egg Chicken Roll Combo,240,0,0,rolls,roll,egg|roll|rolls,0,1.1761024271132314
+r003_d29,r003,9000229,Aloo Tikki Roll Combo,130,1,1,rolls,roll,jain|roll|rolls,0,0.9152873602035897
+r004_d00,r004,9000300,Masala Maggi Bowl,80,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.5298710260172007
+r004_d01,r004,9000301,Cheese Maggi,90,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,2.4323876053276816
+r004_d02,r004,9000302,Egg Maggi,95,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,0.6105775231940636
+r004_d03,r004,9000303,Bread Omelette,65,0,0,night_canteen,egg,egg|late_night|night_canteen,0,1.6596904586555308
+r004_d04,r004,9000304,Veg Sandwich,70,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,2.2197095506010216
+r004_d05,r004,9000305,Grilled Cheese Sandwich,110,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.657138036648949
+r004_d06,r004,9000306,Paneer Sandwich,100,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,4.041402803158012
+r004_d07,r004,9000307,Chai,20,1,0,night_canteen,drink,drink|night_canteen,0,0.30055834766888334
+r004_d08,r004,9000308,Cold Coffee,75,1,0,night_canteen,drink,coffee|drink|night_canteen,0,0.759861074916059
+r004_d09,r004,9000309,Samosa (2 pcs),35,1,0,night_canteen,snack,night_canteen|snack,0,2.1940088836628164
+r004_d10,r004,9000310,Pav Bhaji,120,1,0,night_canteen,street,night_canteen|spicy|street,1,0.47189993005787123
+r004_d11,r004,9000311,Masala Maggi Bowl Combo,110,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.6209642457330649
+r004_d12,r004,9000312,Cheese Maggi Combo,125,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,1.3695917540498914
+r004_d13,r004,9000313,Egg Maggi Combo,140,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,0.42841645519134663
+r004_d14,r004,9000314,Bread Omelette Combo,115,0,0,night_canteen,egg,egg|late_night|night_canteen,0,1.0331497556670306
+r004_d15,r004,9000315,Veg Sandwich Combo,105,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,1.3173622778522551
+r004_d16,r004,9000316,Grilled Cheese Sandwich Combo,130,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.0864818974537245
+r004_d17,r004,9000317,Paneer Sandwich Combo,140,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,1.147432484826423
+r004_d18,r004,9000318,Samosa (2 pcs) Combo,75,1,0,night_canteen,snack,night_canteen|snack,0,0.6552070688083588
+r004_d19,r004,9000319,Pav Bhaji Combo,140,1,0,night_canteen,street,night_canteen|spicy|street,1,1.1253179950641523
+r004_d20,r004,9000320,Mini Masala Maggi Bowl,45,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.7895874356121706
+r004_d21,r004,9000321,Mini Cheese Maggi,65,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,0.8525671751071259
+r004_d22,r004,9000322,Mini Egg Maggi,55,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,1.6449523631300051
+r004_d23,r004,9000323,Mini Bread Omelette,45,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.45937730247144637
+r004_d24,r004,9000324,Mini Veg Sandwich,45,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,0.2465551269133697
+r004_d25,r004,9000325,Mini Grilled Cheese Sandwich,65,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.5677795827741356
+r004_d26,r004,9000326,Mini Paneer Sandwich,85,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,1.1260028369015855
+r004_d27,r004,9000327,Mini Samosa (2 pcs),30,1,0,night_canteen,snack,night_canteen|snack,0,2.218012843216335
+r004_d28,r004,9000328,Mini Pav Bhaji,70,1,0,night_canteen,street,night_canteen|spicy|street,1,0.6302283278586264
+r005_d00,r005,9000400,Aloo Tikki Burger,85,1,0,burgers,burger,burger|burgers,0,0.6050531737627629
+r005_d01,r005,9000401,Veg Cheese Burger,120,1,0,burgers,burger,burger|burgers|cheese,0,0.41134544960079383
+r005_d02,r005,9000402,Chicken Burger,150,0,0,burgers,burger,burger|burgers,0,0.8066946872482386
+r005_d03,r005,9000403,Crispy Chicken Burger,195,0,0,burgers,burger,burger|burgers|fried,0,2.8079702705585396
+r005_d04,r005,9000404,Paneer Burger,155,1,0,burgers,burger,burger|burgers|paneer,0,1.2657900604671597
+r005_d05,r005,9000405,French Fries,95,1,0,burgers,side,burgers|side,0,1.329520369926747
+r005_d06,r005,9000406,Chicken Nuggets,155,0,0,burgers,snack,burgers|fried|snack,0,0.33335626517529837
+r005_d07,r005,9000407,Oreo Shake,120,1,0,burgers,drink,burgers|dessert|drink,0,0.695586136007109
+r005_d08,r005,9000408,Cold Coffee Brew,115,1,0,burgers,drink,burgers|coffee|drink,0,0.5263170733692402
+r005_d09,r005,9000409,Choco Brownie,120,1,0,burgers,dessert,burgers|dessert,0,1.2927015643090904
+r005_d10,r005,9000410,Masala Maggi Bowl,75,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,1.2179842051780254
+r005_d11,r005,9000411,Cheese Maggi,85,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,2.2086842877166273
+r005_d12,r005,9000412,Egg Maggi,90,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,0.41225438118335483
+r005_d13,r005,9000413,Bread Omelette,65,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.8196376691562873
+r005_d14,r005,9000414,Veg Sandwich,80,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,1.2586330711548357
+r005_d15,r005,9000415,Grilled Cheese Sandwich,105,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.232772301026041
+r005_d16,r005,9000416,Paneer Sandwich,110,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,3.477064201334214
+r005_d17,r005,9000417,Chai,20,1,0,night_canteen,drink,drink|night_canteen,0,1.1008849495845119
+r005_d18,r005,9000418,Cold Coffee,70,1,0,night_canteen,drink,coffee|drink|night_canteen,0,0.6020609339194017
+r005_d19,r005,9000419,Samosa (2 pcs),40,1,0,night_canteen,snack,night_canteen|snack,0,0.9846020705034598
+r005_d20,r005,9000420,Pav Bhaji,110,1,0,night_canteen,street,night_canteen|spicy|street,1,0.6065177507124718
+r005_d21,r005,9000421,Aloo Tikki Burger Combo,115,1,0,burgers,burger,burger|burgers,0,0.28828950974466544
+r005_d22,r005,9000422,Veg Cheese Burger Combo,165,1,0,burgers,burger,burger|burgers|cheese,0,0.759416297066571
+r005_d23,r005,9000423,Chicken Burger Combo,200,0,0,burgers,burger,burger|burgers,0,3.197402295443238
+r005_d24,r005,9000424,Crispy Chicken Burger Combo,210,0,0,burgers,burger,burger|burgers|fried,0,0.561437584321033
+r005_d25,r005,9000425,Paneer Burger Combo,195,1,0,burgers,burger,burger|burgers|paneer,0,0.7832941822948649
+r005_d26,r005,9000426,Chicken Nuggets Combo,190,0,0,burgers,snack,burgers|fried|snack,0,1.1176132555842053
+r005_d27,r005,9000427,Masala Maggi Bowl Combo,110,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.8158252590015841
+r005_d28,r005,9000428,Cheese Maggi Combo,135,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,0.5040081019786847
+r005_d29,r005,9000429,Egg Maggi Combo,135,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,4.752183686869367
+r006_d00,r006,9000500,Chicken Biryani,245,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.4168927321857134
+r006_d01,r006,9000501,Mutton Biryani,285,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.9028087439675071
+r006_d02,r006,9000502,Veg Biryani,185,1,0,north_indian,biryani,biryani|north_indian|rice,0,1.2945728761424597
+r006_d03,r006,9000503,Paneer Butter Masala,210,1,0,north_indian,curry,curry|north_indian|paneer,0,1.490857028909279
+r006_d04,r006,9000504,Dal Makhani,180,1,0,north_indian,curry,curry|dal|north_indian,0,1.2459756085141824
+r006_d05,r006,9000505,Butter Chicken,235,0,0,north_indian,curry,curry|north_indian,0,1.3130850224760346
+r006_d06,r006,9000506,Kadhai Paneer,190,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.752999420353102
+r006_d07,r006,9000507,Chole Kulche,165,1,0,north_indian,street,chole|north_indian|street,0,0.8176144214968376
+r006_d08,r006,9000508,Veg Thali,200,1,0,north_indian,thali,north_indian|thali,0,0.407776316767022
+r006_d09,r006,9000509,Chicken Thali,230,0,0,north_indian,thali,north_indian|thali,0,1.7110564541323527
+r006_d10,r006,9000510,Rajma Chawal,135,1,0,north_indian,rice,comfort|north_indian|rice,0,0.4059594206049569
+r006_d11,r006,9000511,Aloo Paratha,90,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.7217349557684817
+r006_d12,r006,9000512,Paneer Paratha,140,1,0,north_indian,paratha,north_indian|paneer|paratha,0,1.298137523370785
+r006_d13,r006,9000513,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,1.3218709583042032
+r006_d14,r006,9000514,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,0.8366127183872504
+r006_d15,r006,9000515,Chicken Tikka,245,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,0.949651322133339
+r006_d16,r006,9000516,Paneer Tikka,200,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,1.2297207803168158
+r006_d17,r006,9000517,Jeera Rice,105,1,1,north_indian,rice,jain|north_indian|rice,0,0.6616468203986917
+r006_d18,r006,9000518,Mix Veg,165,1,1,north_indian,curry,curry|jain|north_indian,0,2.6574371172261797
+r006_d19,r006,9000519,Lassi,75,1,0,north_indian,drink,drink|north_indian,0,0.5870663733329577
+r006_d20,r006,9000520,Gulab Jamun,70,1,0,north_indian,dessert,dessert|north_indian,0,0.8915387362151207
+r006_d21,r006,9000521,Egg Curry,150,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,0.7668060122534187
+r006_d22,r006,9000522,Chicken Biryani Combo,240,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.0820868985403673
+r006_d23,r006,9000523,Mutton Biryani Combo,325,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,2.5569900704030073
+r006_d24,r006,9000524,Veg Biryani Combo,195,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.5685458844840938
+r006_d25,r006,9000525,Paneer Butter Masala Combo,260,1,0,north_indian,curry,curry|north_indian|paneer,0,1.3118001712009109
+r006_d26,r006,9000526,Dal Makhani Combo,190,1,0,north_indian,curry,curry|dal|north_indian,0,1.4659192815153044
+r006_d27,r006,9000527,Butter Chicken Combo,285,0,0,north_indian,curry,curry|north_indian,0,1.9911006901199315
+r006_d28,r006,9000528,Kadhai Paneer Combo,245,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,0.62379127294056
+r006_d29,r006,9000529,Chole Kulche Combo,185,1,0,north_indian,street,chole|north_indian|street,0,0.6091214049549171
+r007_d00,r007,9000600,Masala Dosa,120,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.1297913214327635
+r007_d01,r007,9000601,Plain Dosa,80,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.5282293605312811
+r007_d02,r007,9000602,Mysore Masala Dosa,130,1,0,south_indian,dosa,dosa|south_indian|spicy,1,1.25988791743956
+r007_d03,r007,9000603,Idli Sambar,70,1,0,south_indian,idli,comfort|idli|south_indian,0,1.194647067174637
+r007_d04,r007,9000604,Medu Vada,80,1,0,south_indian,vada,south_indian|vada,0,0.9490853927175916
+r007_d05,r007,9000605,Uttapam,125,1,0,south_indian,dosa,dosa|south_indian,0,0.6362800081046488
+r007_d06,r007,9000606,Paneer Dosa,165,1,0,south_indian,dosa,dosa|paneer|south_indian,0,0.47393595968683055
+r007_d07,r007,9000607,Filter Coffee,50,1,0,south_indian,drink,coffee|drink|south_indian,0,0.7347223370517377
+r007_d08,r007,9000608,Curd Rice,95,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.9584784220166175
+r007_d09,r007,9000609,Chicken Chettinad,260,0,0,south_indian,curry,curry|south_indian|spicy,1,1.0311608795801668
+r007_d10,r007,9000610,Egg Dosa,115,0,0,south_indian,dosa,dosa|egg|south_indian,0,1.7161969005818012
+r007_d11,r007,9000611,Masala Dosa Combo,140,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.9086557363270619
+r007_d12,r007,9000612,Plain Dosa Combo,135,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.389656719839764
+r007_d13,r007,9000613,Mysore Masala Dosa Combo,165,1,0,south_indian,dosa,dosa|south_indian|spicy,1,0.4194225663675869
+r007_d14,r007,9000614,Idli Sambar Combo,100,1,0,south_indian,idli,comfort|idli|south_indian,0,1.170254781705786
+r007_d15,r007,9000615,Medu Vada Combo,120,1,0,south_indian,vada,south_indian|vada,0,1.1206468191455956
+r007_d16,r007,9000616,Uttapam Combo,170,1,0,south_indian,dosa,dosa|south_indian,0,2.229353559927911
+r007_d17,r007,9000617,Paneer Dosa Combo,195,1,0,south_indian,dosa,dosa|paneer|south_indian,0,0.8594089438734426
+r007_d18,r007,9000618,Curd Rice Combo,160,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.23552147529288034
+r007_d19,r007,9000619,Chicken Chettinad Combo,310,0,0,south_indian,curry,curry|south_indian|spicy,1,0.8383938070337826
+r007_d20,r007,9000620,Egg Dosa Combo,180,0,0,south_indian,dosa,dosa|egg|south_indian,0,1.5351650344788743
+r007_d21,r007,9000621,Mini Masala Dosa,85,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.4936300980459961
+r007_d22,r007,9000622,Mini Plain Dosa,60,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.1517344470481579
+r007_d23,r007,9000623,Mini Mysore Masala Dosa,105,1,0,south_indian,dosa,dosa|south_indian|spicy,1,0.48026147321807233
+r007_d24,r007,9000624,Mini Idli Sambar,50,1,0,south_indian,idli,comfort|idli|south_indian,0,2.982552001825917
+r007_d25,r007,9000625,Mini Medu Vada,55,1,0,south_indian,vada,south_indian|vada,0,0.775421713282316
+r007_d26,r007,9000626,Mini Uttapam,70,1,0,south_indian,dosa,dosa|south_indian,0,0.4636424878312666
+r007_d27,r007,9000627,Mini Paneer Dosa,115,1,0,south_indian,dosa,dosa|paneer|south_indian,0,0.7317231494363374
+r007_d28,r007,9000628,Mini Curd Rice,80,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,1.1560347517808638
+r007_d29,r007,9000629,Mini Chicken Chettinad,185,0,0,south_indian,curry,curry|south_indian|spicy,1,1.362397808409898
+r008_d00,r008,9000700,Margherita Pizza,205,1,0,pizza,pizza,cheese|pizza,0,0.6825160949468725
+r008_d01,r008,9000701,Farmhouse Pizza,315,1,0,pizza,pizza,cheese|pizza,0,1.5805231335188934
+r008_d02,r008,9000702,Paneer Tikka Pizza,270,1,0,pizza,pizza,paneer|pizza|spicy,1,0.3637245638757274
+r008_d03,r008,9000703,Chicken Pepperoni Pizza,300,0,0,pizza,pizza,pizza,0,0.5376299229867073
+r008_d04,r008,9000704,Garlic Bread,125,1,0,pizza,bread,bread|cheese|pizza|snack,0,0.4256062477326747
+r008_d05,r008,9000705,Cheese Burst Pizza,380,1,0,pizza,pizza,cheese|pizza,0,0.6163382601236627
+r008_d06,r008,9000706,Pasta Arrabbiata,215,1,0,pizza,pasta,pasta|pizza|spicy,1,1.534634254385344
+r008_d07,r008,9000707,White Sauce Pasta,190,1,0,pizza,pasta,cheese|pasta|pizza,0,0.6918500200851014
+r008_d08,r008,9000708,Choco Lava Cake,105,1,0,pizza,dessert,dessert|pizza,0,0.7676729729880395
+r008_d09,r008,9000709,Peri Peri Fries,90,1,0,pizza,side,pizza|side|spicy,1,1.1750939109406486
+r008_d10,r008,9000710,Margherita Pizza Combo,255,1,0,pizza,pizza,cheese|pizza,0,1.3266829123456838
+r008_d11,r008,9000711,Farmhouse Pizza Combo,320,1,0,pizza,pizza,cheese|pizza,0,0.7811539782465534
+r008_d12,r008,9000712,Paneer Tikka Pizza Combo,360,1,0,pizza,pizza,paneer|pizza|spicy,1,0.5356085876958885
+r008_d13,r008,9000713,Chicken Pepperoni Pizza Combo,410,0,0,pizza,pizza,pizza,0,2.6288912964083364
+r008_d14,r008,9000714,Cheese Burst Pizza Combo,435,1,0,pizza,pizza,cheese|pizza,0,0.7841448176733643
+r008_d15,r008,9000715,Pasta Arrabbiata Combo,250,1,0,pizza,pasta,pasta|pizza|spicy,1,0.8300325303908287
+r008_d16,r008,9000716,White Sauce Pasta Combo,240,1,0,pizza,pasta,cheese|pasta|pizza,0,0.8922987288862522
+r008_d17,r008,9000717,Mini Margherita Pizza,130,1,0,pizza,pizza,cheese|pizza,0,1.4158593843259033
+r008_d18,r008,9000718,Mini Farmhouse Pizza,190,1,0,pizza,pizza,cheese|pizza,0,0.40793665585381267
+r008_d19,r008,9000719,Mini Paneer Tikka Pizza,230,1,0,pizza,pizza,paneer|pizza|spicy,1,3.426745541931987
+r008_d20,r008,9000720,Mini Chicken Pepperoni Pizza,225,0,0,pizza,pizza,pizza,0,0.8167721597570954
+r008_d21,r008,9000721,Mini Cheese Burst Pizza,230,1,0,pizza,pizza,cheese|pizza,0,1.4465104361693042
+r008_d22,r008,9000722,Mini Pasta Arrabbiata,160,1,0,pizza,pasta,pasta|pizza|spicy,1,0.4665130649847414
+r008_d23,r008,9000723,Mini White Sauce Pasta,155,1,0,pizza,pasta,cheese|pasta|pizza,0,1.1036627507421948
+r009_d00,r009,9000800,Aloo Tikki Burger,80,1,0,burgers,burger,burger|burgers,0,0.5156926045313576
+r009_d01,r009,9000801,Veg Cheese Burger,125,1,0,burgers,burger,burger|burgers|cheese,0,1.2112345857934423
+r009_d02,r009,9000802,Chicken Burger,160,0,0,burgers,burger,burger|burgers,0,1.1123085927356853
+r009_d03,r009,9000803,Crispy Chicken Burger,175,0,0,burgers,burger,burger|burgers|fried,0,0.8234314109001514
+r009_d04,r009,9000804,Paneer Burger,170,1,0,burgers,burger,burger|burgers|paneer,0,0.9895176311205678
+r009_d05,r009,9000805,French Fries,90,1,0,burgers,side,burgers|side,0,0.814317806745813
+r009_d06,r009,9000806,Chicken Nuggets,155,0,0,burgers,snack,burgers|fried|snack,0,0.35937411515558737
+r009_d07,r009,9000807,Oreo Shake,125,1,0,burgers,drink,burgers|dessert|drink,0,1.3354123242947868
+r009_d08,r009,9000808,Cold Coffee Brew,125,1,0,burgers,drink,burgers|coffee|drink,0,0.21462851015021536
+r009_d09,r009,9000809,Choco Brownie,125,1,0,burgers,dessert,burgers|dessert,0,1.1775333310883043
+r009_d10,r009,9000810,Aloo Tikki Burger Combo,115,1,0,burgers,burger,burger|burgers,0,0.4538002632047347
+r009_d11,r009,9000811,Veg Cheese Burger Combo,165,1,0,burgers,burger,burger|burgers|cheese,0,1.2331974799662666
+r009_d12,r009,9000812,Chicken Burger Combo,225,0,0,burgers,burger,burger|burgers,0,1.2599371914163204
+r009_d13,r009,9000813,Crispy Chicken Burger Combo,230,0,0,burgers,burger,burger|burgers|fried,0,1.2619042438783952
+r009_d14,r009,9000814,Paneer Burger Combo,205,1,0,burgers,burger,burger|burgers|paneer,0,1.6324231733409982
+r009_d15,r009,9000815,Chicken Nuggets Combo,180,0,0,burgers,snack,burgers|fried|snack,0,2.119192256803611
+r009_d16,r009,9000816,Mini Aloo Tikki Burger,60,1,0,burgers,burger,burger|burgers,0,0.7700926214535428
+r009_d17,r009,9000817,Mini Veg Cheese Burger,85,1,0,burgers,burger,burger|burgers|cheese,0,1.607179907214647
+r009_d18,r009,9000818,Mini Chicken Burger,105,0,0,burgers,burger,burger|burgers,0,0.7593410237131303
+r009_d19,r009,9000819,Mini Crispy Chicken Burger,140,0,0,burgers,burger,burger|burgers|fried,0,1.2073722867954502
+r009_d20,r009,9000820,Mini Paneer Burger,105,1,0,burgers,burger,burger|burgers|paneer,0,1.770447238671802
+r009_d21,r009,9000821,Mini Chicken Nuggets,110,0,0,burgers,snack,burgers|fried|snack,0,0.6089476179742623
+r010_d00,r010,9000900,Veg Hakka Noodles,120,1,0,chinese,noodles,chinese|noodles,0,0.5774729546212224
+r010_d01,r010,9000901,Chicken Hakka Noodles,165,0,0,chinese,noodles,chinese|noodles,0,1.9499028191416299
+r010_d02,r010,9000902,Veg Fried Rice,120,1,0,chinese,rice,chinese|rice,0,0.5387582997239814
+r010_d03,r010,9000903,Chicken Fried Rice,160,0,0,chinese,rice,chinese|rice,0,1.8766798397518445
+r010_d04,r010,9000904,Chilli Paneer,205,1,0,chinese,paneer,chinese|paneer|spicy,1,0.5790624607103727
+r010_d05,r010,9000905,Chilli Chicken,205,0,0,chinese,spicy,chinese|spicy,1,0.8755336704668825
+r010_d06,r010,9000906,Veg Manchurian,160,1,0,chinese,chinese,chinese,0,0.9918453559022075
+r010_d07,r010,9000907,Schezwan Noodles,140,1,0,chinese,noodles,chinese|noodles|spicy,1,0.537381575221711
+r010_d08,r010,9000908,Spring Rolls,110,1,0,chinese,snack,chinese|snack,0,0.8812499261845331
+r010_d09,r010,9000909,Honey Chilli Potato,155,1,0,chinese,snack,chinese|snack,0,0.39137591214525586
+r010_d10,r010,9000910,Hot and Sour Soup,100,1,0,chinese,soup,chinese|soup|spicy,1,0.8101211866723986
+r010_d11,r010,9000911,Veg Hakka Noodles Combo,190,1,0,chinese,noodles,chinese|noodles,0,0.943926135534369
+r010_d12,r010,9000912,Chicken Hakka Noodles Combo,195,0,0,chinese,noodles,chinese|noodles,0,0.2545029867705853
+r010_d13,r010,9000913,Veg Fried Rice Combo,175,1,0,chinese,rice,chinese|rice,0,0.5748007240415893
+r010_d14,r010,9000914,Chicken Fried Rice Combo,190,0,0,chinese,rice,chinese|rice,0,1.1847741784896741
+r010_d15,r010,9000915,Chilli Paneer Combo,260,1,0,chinese,paneer,chinese|paneer|spicy,1,0.5045458549348684
+r010_d16,r010,9000916,Chilli Chicken Combo,255,0,0,chinese,spicy,chinese|spicy,1,1.3082472052715135
+r010_d17,r010,9000917,Veg Manchurian Combo,190,1,0,chinese,chinese,chinese,0,1.389915968944576
+r010_d18,r010,9000918,Schezwan Noodles Combo,180,1,0,chinese,noodles,chinese|noodles|spicy,1,1.181619831712781
+r010_d19,r010,9000919,Spring Rolls Combo,145,1,0,chinese,snack,chinese|snack,0,1.5946598183387029
+r010_d20,r010,9000920,Honey Chilli Potato Combo,170,1,0,chinese,snack,chinese|snack,0,0.3783546874853332
+r010_d21,r010,9000921,Hot and Sour Soup Combo,150,1,0,chinese,soup,chinese|soup|spicy,1,1.8240279930311099
+r010_d22,r010,9000922,Mini Veg Hakka Noodles,95,1,0,chinese,noodles,chinese|noodles,0,0.5420625860955011
+r010_d23,r010,9000923,Mini Chicken Hakka Noodles,125,0,0,chinese,noodles,chinese|noodles,0,1.0612218071654933
+r010_d24,r010,9000924,Mini Veg Fried Rice,100,1,0,chinese,rice,chinese|rice,0,2.940432600227307
+r010_d25,r010,9000925,Mini Chicken Fried Rice,105,0,0,chinese,rice,chinese|rice,0,0.8000908318463591
+r010_d26,r010,9000926,Mini Chilli Paneer,150,1,0,chinese,paneer,chinese|paneer|spicy,1,1.0068944329286849
+r010_d27,r010,9000927,Mini Chilli Chicken,165,0,0,chinese,spicy,chinese|spicy,1,0.5438723320299086
+r010_d28,r010,9000928,Mini Veg Manchurian,120,1,0,chinese,chinese,chinese,0,2.918591220840385
+r010_d29,r010,9000929,Mini Schezwan Noodles,105,1,0,chinese,noodles,chinese|noodles|spicy,1,0.5755033448932536
+r011_d00,r011,9001000,Quinoa Salad Bowl,210,1,1,healthy,salad,healthy|jain|salad,0,1.4640735973899361
+r011_d01,r011,9001001,Grilled Chicken Bowl,255,0,0,healthy,healthy,healthy,0,1.4654227538521776
+r011_d02,r011,9001002,Paneer Protein Bowl,220,1,0,healthy,healthy,healthy|paneer,0,0.3429513502682435
+r011_d03,r011,9001003,Fruit Bowl,120,1,1,healthy,healthy,dessert|healthy|jain,0,0.7162577610718572
+r011_d04,r011,9001004,Smoothie,150,1,0,healthy,drink,drink|healthy,0,2.743103576606947
+r011_d05,r011,9001005,Sprouts Chaat,120,1,0,healthy,healthy,healthy|street,0,2.2603786877016585
+r011_d06,r011,9001006,Egg White Wrap,200,0,0,healthy,healthy,egg|healthy|roll,0,2.2487512734427226
+r011_d07,r011,9001007,Hummus Platter,185,1,0,healthy,healthy,healthy,0,1.1293907930355362
+r011_d08,r011,9001008,Quinoa Salad Bowl Combo,280,1,1,healthy,salad,healthy|jain|salad,0,1.2689563394952874
+r011_d09,r011,9001009,Grilled Chicken Bowl Combo,310,0,0,healthy,healthy,healthy,0,0.45767714359196154
+r011_d10,r011,9001010,Paneer Protein Bowl Combo,250,1,0,healthy,healthy,healthy|paneer,0,0.9532884567208376
+r011_d11,r011,9001011,Sprouts Chaat Combo,170,1,0,healthy,healthy,healthy|street,0,1.7100592125000036
+r011_d12,r011,9001012,Egg White Wrap Combo,205,0,0,healthy,healthy,egg|healthy|roll,0,1.1609891832048327
+r011_d13,r011,9001013,Hummus Platter Combo,270,1,0,healthy,healthy,healthy,0,0.8853711079275206
+r011_d14,r011,9001014,Mini Quinoa Salad Bowl,165,1,1,healthy,salad,healthy|jain|salad,0,0.9133545610029783
+r011_d15,r011,9001015,Mini Grilled Chicken Bowl,165,0,0,healthy,healthy,healthy,0,0.4722771311860468
+r011_d16,r011,9001016,Mini Paneer Protein Bowl,165,1,0,healthy,healthy,healthy|paneer,0,1.2646037044204186
+r011_d17,r011,9001017,Mini Sprouts Chaat,85,1,0,healthy,healthy,healthy|street,0,0.9290332194704873
+r011_d18,r011,9001018,Mini Egg White Wrap,130,0,0,healthy,healthy,egg|healthy|roll,0,1.8880305398071444
+r011_d19,r011,9001019,Mini Hummus Platter,155,1,0,healthy,healthy,healthy,0,1.023622620619885
+r012_d00,r012,9001100,Chicken Biryani,220,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.2555428396508754
+r012_d01,r012,9001101,Mutton Biryani,305,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.9347687111289629
+r012_d02,r012,9001102,Veg Biryani,185,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.4740115799474838
+r012_d03,r012,9001103,Paneer Butter Masala,190,1,0,north_indian,curry,curry|north_indian|paneer,0,1.1392141890644394
+r012_d04,r012,9001104,Dal Makhani,145,1,0,north_indian,curry,curry|dal|north_indian,0,0.7069916208546063
+r012_d05,r012,9001105,Butter Chicken,245,0,0,north_indian,curry,curry|north_indian,0,0.7390611275736069
+r012_d06,r012,9001106,Kadhai Paneer,185,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.2054726136933394
+r012_d07,r012,9001107,Chole Kulche,150,1,0,north_indian,street,chole|north_indian|street,0,1.157731669498958
+r012_d08,r012,9001108,Veg Thali,170,1,0,north_indian,thali,north_indian|thali,0,0.5047674753200163
+r012_d09,r012,9001109,Chicken Thali,215,0,0,north_indian,thali,north_indian|thali,0,2.3694696742060604
+r012_d10,r012,9001110,Rajma Chawal,145,1,0,north_indian,rice,comfort|north_indian|rice,0,1.2103549849871373
+r012_d11,r012,9001111,Aloo Paratha,85,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.2808336804551776
+r012_d12,r012,9001112,Paneer Paratha,130,1,0,north_indian,paratha,north_indian|paneer|paratha,0,1.0176193898834351
+r012_d13,r012,9001113,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,0.9318657560397365
+r012_d14,r012,9001114,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,0.20115074842514102
+r012_d15,r012,9001115,Chicken Tikka,250,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,2.5519631381564047
+r012_d16,r012,9001116,Paneer Tikka,195,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,0.7962166895954046
+r012_d17,r012,9001117,Jeera Rice,125,1,1,north_indian,rice,jain|north_indian|rice,0,0.5847285084182157
+r012_d18,r012,9001118,Mix Veg,140,1,1,north_indian,curry,curry|jain|north_indian,0,2.3548832955499677
+r012_d19,r012,9001119,Lassi,75,1,0,north_indian,drink,drink|north_indian,0,0.8174516391005789
+r012_d20,r012,9001120,Gulab Jamun,70,1,0,north_indian,dessert,dessert|north_indian,0,1.0215753393380511
+r012_d21,r012,9001121,Egg Curry,160,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,0.9455588129611376
+r012_d22,r012,9001122,Masala Dosa,110,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.2451857101672743
+r012_d23,r012,9001123,Plain Dosa,85,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.6665762043565888
+r012_d24,r012,9001124,Mysore Masala Dosa,130,1,0,south_indian,dosa,dosa|south_indian|spicy,1,1.7885383502304442
+r012_d25,r012,9001125,Idli Sambar,80,1,0,south_indian,idli,comfort|idli|south_indian,0,0.7453882095023375
+r012_d26,r012,9001126,Medu Vada,65,1,0,south_indian,vada,south_indian|vada,0,1.0188263755854812
+r012_d27,r012,9001127,Uttapam,110,1,0,south_indian,dosa,dosa|south_indian,0,1.0084264373551128
+r012_d28,r012,9001128,Paneer Dosa,140,1,0,south_indian,dosa,dosa|paneer|south_indian,0,1.290435216313136
+r012_d29,r012,9001129,Filter Coffee,50,1,0,south_indian,drink,coffee|drink|south_indian,0,1.491740562839948
+r013_d00,r013,9001200,Veg Momos (8 pcs),125,1,0,momos,momos,momos|steamed,0,0.6596118660161049
+r013_d01,r013,9001201,Chicken Momos (8 pcs),135,0,0,momos,momos,momos|steamed,0,0.4469515409189769
+r013_d02,r013,9001202,Paneer Momos (8 pcs),135,1,0,momos,momos,momos|paneer,0,0.7040369200405325
+r013_d03,r013,9001203,Fried Veg Momos,115,1,0,momos,momos,fried|momos,0,1.18213079766921
+r013_d04,r013,9001204,Tandoori Momos,175,0,0,momos,momos,momos|spicy|tandoor,1,1.5442982599253108
+r013_d05,r013,9001205,Kurkure Momos,150,1,0,momos,momos,fried|momos,0,0.32136820665709837
+r013_d06,r013,9001206,Veg Thukpa,120,1,0,momos,soup,momos|noodles|soup,0,0.9926356747557558
+r013_d07,r013,9001207,Chicken Thukpa,155,0,0,momos,soup,momos|noodles|soup,0,0.9398339501068954
+r013_d08,r013,9001208,Chilli Momos,170,1,0,momos,momos,chinese|momos|spicy,1,1.1449213030759724
+r013_d09,r013,9001209,Hot Lemon Tea,45,1,0,momos,drink,drink|momos,0,0.5134190320879657
+r013_d10,r013,9001210,Veg Momos (8 pcs) Combo,170,1,0,momos,momos,momos|steamed,0,0.5189258303827489
+r013_d11,r013,9001211,Chicken Momos (8 pcs) Combo,170,0,0,momos,momos,momos|steamed,0,2.110591895170182
+r013_d12,r013,9001212,Paneer Momos (8 pcs) Combo,175,1,0,momos,momos,momos|paneer,0,0.2229027042602729
+r013_d13,r013,9001213,Fried Veg Momos Combo,180,1,0,momos,momos,fried|momos,0,0.6066386113491541
+r013_d14,r013,9001214,Tandoori Momos Combo,215,0,0,momos,momos,momos|spicy|tandoor,1,0.7826785713906863
+r013_d15,r013,9001215,Kurkure Momos Combo,175,1,0,momos,momos,fried|momos,0,0.8294040911718863
+r013_d16,r013,9001216,Veg Thukpa Combo,190,1,0,momos,soup,momos|noodles|soup,0,0.6665698235008591
+r013_d17,r013,9001217,Chicken Thukpa Combo,215,0,0,momos,soup,momos|noodles|soup,0,1.3328577523839666
+r013_d18,r013,9001218,Chilli Momos Combo,190,1,0,momos,momos,chinese|momos|spicy,1,1.2634107689005263
+r013_d19,r013,9001219,Mini Veg Momos (8 pcs),85,1,0,momos,momos,momos|steamed,0,0.9153346947749947
+r013_d20,r013,9001220,Mini Chicken Momos (8 pcs),95,0,0,momos,momos,momos|steamed,0,0.6884418198271289
+r013_d21,r013,9001221,Mini Paneer Momos (8 pcs),85,1,0,momos,momos,momos|paneer,0,0.873489762527456
+r013_d22,r013,9001222,Mini Fried Veg Momos,80,1,0,momos,momos,fried|momos,0,1.042844158842886
+r013_d23,r013,9001223,Mini Tandoori Momos,130,0,0,momos,momos,momos|spicy|tandoor,1,0.6369567585455792
+r013_d24,r013,9001224,Mini Kurkure Momos,100,1,0,momos,momos,fried|momos,0,1.3956346432128177
+r013_d25,r013,9001225,Mini Veg Thukpa,85,1,0,momos,soup,momos|noodles|soup,0,1.8084011041904382
+r013_d26,r013,9001226,Mini Chicken Thukpa,125,0,0,momos,soup,momos|noodles|soup,0,2.3673733607453946
+r013_d27,r013,9001227,Mini Chilli Momos,110,1,0,momos,momos,chinese|momos|spicy,1,2.2660930543975497
+r014_d00,r014,9001300,Paneer Kathi Roll,160,1,0,rolls,roll,paneer|roll|rolls,0,1.0741563004855983
+r014_d01,r014,9001301,Paneer Tikka Wrap,175,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.9051137023937689
+r014_d02,r014,9001302,Chicken Kathi Roll,155,0,0,rolls,roll,roll|rolls,0,0.9031813836994118
+r014_d03,r014,9001303,Egg Roll,95,0,0,rolls,roll,egg|roll|rolls,0,0.8699134126688178
+r014_d04,r014,9001304,Double Egg Chicken Roll,170,0,0,rolls,roll,egg|roll|rolls,0,1.0036165321895831
+r014_d05,r014,9001305,Aloo Tikki Roll,100,1,1,rolls,roll,jain|roll|rolls,0,2.0121112044837735
+r014_d06,r014,9001306,Mushroom Roll,150,1,0,rolls,roll,roll|rolls,0,1.2041477425836695
+r014_d07,r014,9001307,Mutton Seekh Roll,210,0,0,rolls,roll,roll|rolls|spicy,1,0.5013159662588863
+r014_d08,r014,9001308,Veg Seekh Roll,115,1,0,rolls,roll,roll|rolls,0,1.75799451446344
+r014_d09,r014,9001309,Chilli Paneer Roll,140,1,0,rolls,roll,chinese|paneer|roll|rolls|spicy,1,1.1353782322319208
+r014_d10,r014,9001310,Masala Fries,80,1,0,rolls,side,rolls|side|snack,0,1.342401300337179
+r014_d11,r014,9001311,Cold Coffee,90,1,0,rolls,drink,coffee|drink|rolls,0,1.1895980704828062
+r014_d12,r014,9001312,Coke,40,1,0,rolls,drink,drink|rolls,0,1.2232420525371952
+r014_d13,r014,9001313,Paneer Kathi Roll Combo,205,1,0,rolls,roll,paneer|roll|rolls,0,1.258262047998595
+r014_d14,r014,9001314,Paneer Tikka Wrap Combo,215,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.355554034878732
+r014_d15,r014,9001315,Chicken Kathi Roll Combo,180,0,0,rolls,roll,roll|rolls,0,1.3317816101873354
+r014_d16,r014,9001316,Egg Roll Combo,130,0,0,rolls,roll,egg|roll|rolls,0,0.6522931346130205
+r014_d17,r014,9001317,Double Egg Chicken Roll Combo,215,0,0,rolls,roll,egg|roll|rolls,0,0.7479507997220766
+r014_d18,r014,9001318,Aloo Tikki Roll Combo,135,1,1,rolls,roll,jain|roll|rolls,0,0.9988487512900395
+r014_d19,r014,9001319,Mushroom Roll Combo,185,1,0,rolls,roll,roll|rolls,0,2.638273270866172
+r014_d20,r014,9001320,Mutton Seekh Roll Combo,270,0,0,rolls,roll,roll|rolls|spicy,1,0.5480403362679926
+r014_d21,r014,9001321,Veg Seekh Roll Combo,170,1,0,rolls,roll,roll|rolls,0,0.9788602036301494
+r014_d22,r014,9001322,Chilli Paneer Roll Combo,220,1,0,rolls,roll,chinese|paneer|roll|rolls|spicy,1,0.8577014136462379
+r014_d23,r014,9001323,Mini Paneer Kathi Roll,90,1,0,rolls,roll,paneer|roll|rolls,0,1.741269864642573
+r014_d24,r014,9001324,Mini Paneer Tikka Wrap,105,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.8439369850061461
+r014_d25,r014,9001325,Mini Chicken Kathi Roll,110,0,0,rolls,roll,roll|rolls,0,1.1432478592522854
+r014_d26,r014,9001326,Mini Egg Roll,70,0,0,rolls,roll,egg|roll|rolls,0,0.5489064036280714
+r014_d27,r014,9001327,Mini Double Egg Chicken Roll,135,0,0,rolls,roll,egg|roll|rolls,0,1.9402319528280048
+r014_d28,r014,9001328,Mini Aloo Tikki Roll,65,1,1,rolls,roll,jain|roll|rolls,0,0.4273699465190385
+r014_d29,r014,9001329,Mini Mushroom Roll,95,1,0,rolls,roll,roll|rolls,0,1.320515094542926
+r015_d00,r015,9001400,Margherita Pizza,220,1,0,pizza,pizza,cheese|pizza,0,1.461098997044227
+r015_d01,r015,9001401,Farmhouse Pizza,280,1,0,pizza,pizza,cheese|pizza,0,1.2197233771535922
+r015_d02,r015,9001402,Paneer Tikka Pizza,325,1,0,pizza,pizza,paneer|pizza|spicy,1,1.4370428686290762
+r015_d03,r015,9001403,Chicken Pepperoni Pizza,340,0,0,pizza,pizza,pizza,0,0.7485074699831936
+r015_d04,r015,9001404,Garlic Bread,115,1,0,pizza,bread,bread|cheese|pizza|snack,0,2.4292066107446137
+r015_d05,r015,9001405,Cheese Burst Pizza,345,1,0,pizza,pizza,cheese|pizza,0,2.200940398517637
+r015_d06,r015,9001406,Pasta Arrabbiata,200,1,0,pizza,pasta,pasta|pizza|spicy,1,1.2356931872188928
+r015_d07,r015,9001407,White Sauce Pasta,225,1,0,pizza,pasta,cheese|pasta|pizza,0,1.0754151462405397
+r015_d08,r015,9001408,Choco Lava Cake,110,1,0,pizza,dessert,dessert|pizza,0,1.6392714070467063
+r015_d09,r015,9001409,Peri Peri Fries,105,1,0,pizza,side,pizza|side|spicy,1,0.6456019369334466
+r015_d10,r015,9001410,Aloo Tikki Burger,80,1,0,burgers,burger,burger|burgers,0,1.46279095896896
+r015_d11,r015,9001411,Veg Cheese Burger,120,1,0,burgers,burger,burger|burgers|cheese,0,1.2264526597363765
+r015_d12,r015,9001412,Chicken Burger,170,0,0,burgers,burger,burger|burgers,0,0.798592179040597
+r015_d13,r015,9001413,Crispy Chicken Burger,190,0,0,burgers,burger,burger|burgers|fried,0,1.2552133549451039
+r015_d14,r015,9001414,Paneer Burger,145,1,0,burgers,burger,burger|burgers|paneer,0,2.3759155898495825
+r015_d15,r015,9001415,French Fries,95,1,0,burgers,side,burgers|side,0,0.370442439269844
+r015_d16,r015,9001416,Chicken Nuggets,135,0,0,burgers,snack,burgers|fried|snack,0,0.5419253073225879
+r015_d17,r015,9001417,Oreo Shake,120,1,0,burgers,drink,burgers|dessert|drink,0,0.8484786952640981
+r015_d18,r015,9001418,Cold Coffee Brew,110,1,0,burgers,drink,burgers|coffee|drink,0,1.4503736012647026
+r015_d19,r015,9001419,Choco Brownie,130,1,0,burgers,dessert,burgers|dessert,0,1.208800713688035
+r015_d20,r015,9001420,Margherita Pizza Combo,225,1,0,pizza,pizza,cheese|pizza,0,1.4472725726800943
+r015_d21,r015,9001421,Farmhouse Pizza Combo,345,1,0,pizza,pizza,cheese|pizza,0,0.8035925222817938
+r015_d22,r015,9001422,Paneer Tikka Pizza Combo,355,1,0,pizza,pizza,paneer|pizza|spicy,1,1.021871710564323
+r015_d23,r015,9001423,Chicken Pepperoni Pizza Combo,390,0,0,pizza,pizza,pizza,0,1.87258413043982
+r015_d24,r015,9001424,Cheese Burst Pizza Combo,445,1,0,pizza,pizza,cheese|pizza,0,1.129375730239502
+r015_d25,r015,9001425,Pasta Arrabbiata Combo,255,1,0,pizza,pasta,pasta|pizza|spicy,1,1.337893908595312
+r015_d26,r015,9001426,White Sauce Pasta Combo,250,1,0,pizza,pasta,cheese|pasta|pizza,0,0.999164758142822
+r015_d27,r015,9001427,Aloo Tikki Burger Combo,125,1,0,burgers,burger,burger|burgers,0,0.7155793335943312
+r015_d28,r015,9001428,Veg Cheese Burger Combo,190,1,0,burgers,burger,burger|burgers|cheese,0,1.5014642839051566
+r015_d29,r015,9001429,Chicken Burger Combo,195,0,0,burgers,burger,burger|burgers,0,1.7938003627578336
+r016_d00,r016,9001500,Masala Maggi Bowl,70,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.5971878185412131
+r016_d01,r016,9001501,Cheese Maggi,100,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,1.3848013198470193
+r016_d02,r016,9001502,Egg Maggi,100,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,1.3001860234239961
+r016_d03,r016,9001503,Bread Omelette,65,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.8847579708311623
+r016_d04,r016,9001504,Veg Sandwich,75,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,4.336545602409667
+r016_d05,r016,9001505,Grilled Cheese Sandwich,100,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,2.4186480810971798
+r016_d06,r016,9001506,Paneer Sandwich,115,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,1.2797991490438
+r016_d07,r016,9001507,Chai,20,1,0,night_canteen,drink,drink|night_canteen,0,1.3058263919821231
+r016_d08,r016,9001508,Cold Coffee,70,1,0,night_canteen,drink,coffee|drink|night_canteen,0,2.392718360350961
+r016_d09,r016,9001509,Samosa (2 pcs),45,1,0,night_canteen,snack,night_canteen|snack,0,1.9725768689739127
+r016_d10,r016,9001510,Pav Bhaji,105,1,0,night_canteen,street,night_canteen|spicy|street,1,0.9644945397837937
+r016_d11,r016,9001511,Chicken Biryani,215,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.3139189446600572
+r016_d12,r016,9001512,Mutton Biryani,310,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.9546469355117374
+r016_d13,r016,9001513,Veg Biryani,185,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.5123382754632916
+r016_d14,r016,9001514,Paneer Butter Masala,190,1,0,north_indian,curry,curry|north_indian|paneer,0,0.38455188570175336
+r016_d15,r016,9001515,Dal Makhani,150,1,0,north_indian,curry,curry|dal|north_indian,0,1.1457639590533277
+r016_d16,r016,9001516,Butter Chicken,240,0,0,north_indian,curry,curry|north_indian,0,5.395290895601111
+r016_d17,r016,9001517,Kadhai Paneer,225,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,2.3659510915734177
+r016_d18,r016,9001518,Chole Kulche,140,1,0,north_indian,street,chole|north_indian|street,0,0.9132472833217491
+r016_d19,r016,9001519,Veg Thali,200,1,0,north_indian,thali,north_indian|thali,0,1.0378485725184108
+r016_d20,r016,9001520,Chicken Thali,260,0,0,north_indian,thali,north_indian|thali,0,0.7827046183156762
+r016_d21,r016,9001521,Rajma Chawal,120,1,0,north_indian,rice,comfort|north_indian|rice,0,0.39606572015375996
+r016_d22,r016,9001522,Aloo Paratha,85,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.8470292476509823
+r016_d23,r016,9001523,Paneer Paratha,125,1,0,north_indian,paratha,north_indian|paneer|paratha,0,1.00511642043809
+r016_d24,r016,9001524,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,1.1142910418941259
+r016_d25,r016,9001525,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,2.087100481648057
+r016_d26,r016,9001526,Chicken Tikka,210,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,1.3454573510289065
+r016_d27,r016,9001527,Paneer Tikka,240,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,2.1068121972721414
+r016_d28,r016,9001528,Jeera Rice,110,1,1,north_indian,rice,jain|north_indian|rice,0,1.4455061055061245
+r016_d29,r016,9001529,Mix Veg,135,1,1,north_indian,curry,curry|jain|north_indian,0,1.3658764957693421
+r017_d00,r017,9001600,Masala Dosa,120,1,1,south_indian,dosa,dosa|jain|south_indian,0,2.186143517645067
+r017_d01,r017,9001601,Plain Dosa,80,1,1,south_indian,dosa,dosa|jain|south_indian,0,2.441076117426851
+r017_d02,r017,9001602,Mysore Masala Dosa,145,1,0,south_indian,dosa,dosa|south_indian|spicy,1,0.5008997464707842
+r017_d03,r017,9001603,Idli Sambar,80,1,0,south_indian,idli,comfort|idli|south_indian,0,1.0631314788909796
+r017_d04,r017,9001604,Medu Vada,80,1,0,south_indian,vada,south_indian|vada,0,1.9742889086229813
+r017_d05,r017,9001605,Uttapam,105,1,0,south_indian,dosa,dosa|south_indian,0,1.2351849093985654
+r017_d06,r017,9001606,Paneer Dosa,140,1,0,south_indian,dosa,dosa|paneer|south_indian,0,1.3102138482460366
+r017_d07,r017,9001607,Filter Coffee,45,1,0,south_indian,drink,coffee|drink|south_indian,0,0.6376995680796872
+r017_d08,r017,9001608,Curd Rice,110,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.8953814522194076
+r017_d09,r017,9001609,Chicken Chettinad,245,0,0,south_indian,curry,curry|south_indian|spicy,1,2.894477888488621
+r017_d10,r017,9001610,Egg Dosa,115,0,0,south_indian,dosa,dosa|egg|south_indian,0,0.863865955677085
+r017_d11,r017,9001611,Masala Dosa Combo,165,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.5847771694787361
+r017_d12,r017,9001612,Plain Dosa Combo,125,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.6626478304539637
+r017_d13,r017,9001613,Mysore Masala Dosa Combo,155,1,0,south_indian,dosa,dosa|south_indian|spicy,1,0.9057765243434874
+r017_d14,r017,9001614,Idli Sambar Combo,120,1,0,south_indian,idli,comfort|idli|south_indian,0,1.0377166602008654
+r017_d15,r017,9001615,Medu Vada Combo,120,1,0,south_indian,vada,south_indian|vada,0,0.9481165240391621
+r017_d16,r017,9001616,Uttapam Combo,165,1,0,south_indian,dosa,dosa|south_indian,0,2.8046450857643834
+r017_d17,r017,9001617,Paneer Dosa Combo,190,1,0,south_indian,dosa,dosa|paneer|south_indian,0,0.3009149998425518
+r017_d18,r017,9001618,Curd Rice Combo,135,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,1.0087548304719898
+r017_d19,r017,9001619,Chicken Chettinad Combo,250,0,0,south_indian,curry,curry|south_indian|spicy,1,1.328236760691031
+r017_d20,r017,9001620,Egg Dosa Combo,150,0,0,south_indian,dosa,dosa|egg|south_indian,0,1.8430581240818673
+r017_d21,r017,9001621,Mini Masala Dosa,85,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.1167634206381145
+r017_d22,r017,9001622,Mini Plain Dosa,65,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.1777279992009975
+r017_d23,r017,9001623,Mini Mysore Masala Dosa,95,1,0,south_indian,dosa,dosa|south_indian|spicy,1,1.5199692484946379
+r017_d24,r017,9001624,Mini Idli Sambar,50,1,0,south_indian,idli,comfort|idli|south_indian,0,1.0008042312733783
+r017_d25,r017,9001625,Mini Medu Vada,55,1,0,south_indian,vada,south_indian|vada,0,0.22980520191357637
+r017_d26,r017,9001626,Mini Uttapam,75,1,0,south_indian,dosa,dosa|south_indian,0,0.49054304039484753
+r017_d27,r017,9001627,Mini Paneer Dosa,110,1,0,south_indian,dosa,dosa|paneer|south_indian,0,0.8583314902299588
+r017_d28,r017,9001628,Mini Curd Rice,75,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.5537207285720254
+r017_d29,r017,9001629,Mini Chicken Chettinad,165,0,0,south_indian,curry,curry|south_indian|spicy,1,4.36865182762581
+r018_d00,r018,9001700,Veg Hakka Noodles,120,1,0,chinese,noodles,chinese|noodles,0,0.5018156798575165
+r018_d01,r018,9001701,Chicken Hakka Noodles,165,0,0,chinese,noodles,chinese|noodles,0,0.9322743768645044
+r018_d02,r018,9001702,Veg Fried Rice,130,1,0,chinese,rice,chinese|rice,0,0.9503638962980431
+r018_d03,r018,9001703,Chicken Fried Rice,175,0,0,chinese,rice,chinese|rice,0,0.6330634182888211
+r018_d04,r018,9001704,Chilli Paneer,190,1,0,chinese,paneer,chinese|paneer|spicy,1,1.2457350517013315
+r018_d05,r018,9001705,Chilli Chicken,215,0,0,chinese,spicy,chinese|spicy,1,0.4528051445612259
+r018_d06,r018,9001706,Veg Manchurian,165,1,0,chinese,chinese,chinese,0,0.6187048001927237
+r018_d07,r018,9001707,Schezwan Noodles,135,1,0,chinese,noodles,chinese|noodles|spicy,1,0.993637123409777
+r018_d08,r018,9001708,Spring Rolls,115,1,0,chinese,snack,chinese|snack,0,0.8271918541709518
+r018_d09,r018,9001709,Honey Chilli Potato,160,1,0,chinese,snack,chinese|snack,0,1.444523093927001
+r018_d10,r018,9001710,Hot and Sour Soup,110,1,0,chinese,soup,chinese|soup|spicy,1,2.506951152043378
+r018_d11,r018,9001711,Veg Momos (8 pcs),110,1,0,momos,momos,momos|steamed,0,0.8572784764313715
+r018_d12,r018,9001712,Chicken Momos (8 pcs),130,0,0,momos,momos,momos|steamed,0,3.190814109934102
+r018_d13,r018,9001713,Paneer Momos (8 pcs),135,1,0,momos,momos,momos|paneer,0,0.4786431597078098
+r018_d14,r018,9001714,Fried Veg Momos,130,1,0,momos,momos,fried|momos,0,2.43744722418806
+r018_d15,r018,9001715,Tandoori Momos,155,0,0,momos,momos,momos|spicy|tandoor,1,0.45224795345205326
+r018_d16,r018,9001716,Kurkure Momos,140,1,0,momos,momos,fried|momos,0,1.2867710592952852
+r018_d17,r018,9001717,Veg Thukpa,120,1,0,momos,soup,momos|noodles|soup,0,0.6768279513659428
+r018_d18,r018,9001718,Chicken Thukpa,155,0,0,momos,soup,momos|noodles|soup,0,0.6522011589469247
+r018_d19,r018,9001719,Chilli Momos,135,1,0,momos,momos,chinese|momos|spicy,1,3.931337608485455
+r018_d20,r018,9001720,Hot Lemon Tea,40,1,0,momos,drink,drink|momos,0,1.7024279408312484
+r018_d21,r018,9001721,Veg Hakka Noodles Combo,160,1,0,chinese,noodles,chinese|noodles,0,0.8944251958440808
+r018_d22,r018,9001722,Chicken Hakka Noodles Combo,225,0,0,chinese,noodles,chinese|noodles,0,0.20371669487642652
+r018_d23,r018,9001723,Veg Fried Rice Combo,160,1,0,chinese,rice,chinese|rice,0,0.3374387697848963
+r018_d24,r018,9001724,Chicken Fried Rice Combo,210,0,0,chinese,rice,chinese|rice,0,0.4881095627097894
+r018_d25,r018,9001725,Chilli Paneer Combo,255,1,0,chinese,paneer,chinese|paneer|spicy,1,0.9736905847314774
+r018_d26,r018,9001726,Chilli Chicken Combo,275,0,0,chinese,spicy,chinese|spicy,1,1.2796537661432636
+r018_d27,r018,9001727,Veg Manchurian Combo,230,1,0,chinese,chinese,chinese,0,0.5824347032894978
+r018_d28,r018,9001728,Schezwan Noodles Combo,190,1,0,chinese,noodles,chinese|noodles|spicy,1,1.5484099109116012
+r018_d29,r018,9001729,Spring Rolls Combo,180,1,0,chinese,snack,chinese|snack,0,1.3989531716179664
+r019_d00,r019,9001800,Chicken Biryani,225,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.0532739124967743
+r019_d01,r019,9001801,Mutton Biryani,280,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.6215645584065159
+r019_d02,r019,9001802,Veg Biryani,160,1,0,north_indian,biryani,biryani|north_indian|rice,0,1.4082139814960393
+r019_d03,r019,9001803,Paneer Butter Masala,180,1,0,north_indian,curry,curry|north_indian|paneer,0,2.537369899888222
+r019_d04,r019,9001804,Dal Makhani,180,1,0,north_indian,curry,curry|dal|north_indian,0,0.5483865488123726
+r019_d05,r019,9001805,Butter Chicken,240,0,0,north_indian,curry,curry|north_indian,0,0.727176608814101
+r019_d06,r019,9001806,Kadhai Paneer,200,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.041635397459334
+r019_d07,r019,9001807,Chole Kulche,170,1,0,north_indian,street,chole|north_indian|street,0,0.33803084986812143
+r019_d08,r019,9001808,Veg Thali,180,1,0,north_indian,thali,north_indian|thali,0,0.3923386374045779
+r019_d09,r019,9001809,Chicken Thali,235,0,0,north_indian,thali,north_indian|thali,0,2.484510341065336
+r019_d10,r019,9001810,Rajma Chawal,130,1,0,north_indian,rice,comfort|north_indian|rice,0,1.1986338447103058
+r019_d11,r019,9001811,Aloo Paratha,95,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.685853769425256
+r019_d12,r019,9001812,Paneer Paratha,120,1,0,north_indian,paratha,north_indian|paneer|paratha,0,0.9771423297934677
+r019_d13,r019,9001813,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,0.7487579684875322
+r019_d14,r019,9001814,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,1.0601899050389882
+r019_d15,r019,9001815,Chicken Tikka,220,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,0.7646824767439194
+r019_d16,r019,9001816,Paneer Tikka,230,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,0.9330473514697649
+r019_d17,r019,9001817,Jeera Rice,120,1,1,north_indian,rice,jain|north_indian|rice,0,1.4877262098867765
+r019_d18,r019,9001818,Mix Veg,155,1,1,north_indian,curry,curry|jain|north_indian,0,1.4277971713269935
+r019_d19,r019,9001819,Lassi,65,1,0,north_indian,drink,drink|north_indian,0,2.3859726973158253
+r019_d20,r019,9001820,Gulab Jamun,60,1,0,north_indian,dessert,dessert|north_indian,0,1.2508600954528797
+r019_d21,r019,9001821,Egg Curry,155,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,1.014111834649439
+r019_d22,r019,9001822,Chicken Biryani Combo,235,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,2.643337135778955
+r019_d23,r019,9001823,Mutton Biryani Combo,335,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.8773779015443723
+r019_d24,r019,9001824,Veg Biryani Combo,230,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.2718868625081266
+r019_d25,r019,9001825,Paneer Butter Masala Combo,235,1,0,north_indian,curry,curry|north_indian|paneer,0,1.612044409676173
+r019_d26,r019,9001826,Dal Makhani Combo,180,1,0,north_indian,curry,curry|dal|north_indian,0,1.1621454005426621
+r019_d27,r019,9001827,Butter Chicken Combo,275,0,0,north_indian,curry,curry|north_indian,0,0.9861564885159806
+r019_d28,r019,9001828,Kadhai Paneer Combo,240,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.6397106148025613
+r019_d29,r019,9001829,Chole Kulche Combo,185,1,0,north_indian,street,chole|north_indian|street,0,0.7684096066158864
+r020_d00,r020,9001900,Margherita Pizza,205,1,0,pizza,pizza,cheese|pizza,0,1.6607841412620652
+r020_d01,r020,9001901,Farmhouse Pizza,320,1,0,pizza,pizza,cheese|pizza,0,0.6724347922636599
+r020_d02,r020,9001902,Paneer Tikka Pizza,285,1,0,pizza,pizza,paneer|pizza|spicy,1,0.5603404593373329
+r020_d03,r020,9001903,Chicken Pepperoni Pizza,370,0,0,pizza,pizza,pizza,0,0.28632112224239603
+r020_d04,r020,9001904,Garlic Bread,130,1,0,pizza,bread,bread|cheese|pizza|snack,0,1.5719439559814696
+r020_d05,r020,9001905,Cheese Burst Pizza,365,1,0,pizza,pizza,cheese|pizza,0,0.22572787322618534
+r020_d06,r020,9001906,Pasta Arrabbiata,210,1,0,pizza,pasta,pasta|pizza|spicy,1,2.0953930737189026
+r020_d07,r020,9001907,White Sauce Pasta,205,1,0,pizza,pasta,cheese|pasta|pizza,0,0.8117896311568844
+r020_d08,r020,9001908,Choco Lava Cake,90,1,0,pizza,dessert,dessert|pizza,0,1.620512052272822
+r020_d09,r020,9001909,Peri Peri Fries,110,1,0,pizza,side,pizza|side|spicy,1,1.2742686579642188
+r020_d10,r020,9001910,Margherita Pizza Combo,235,1,0,pizza,pizza,cheese|pizza,0,3.009384292463763
+r020_d11,r020,9001911,Farmhouse Pizza Combo,290,1,0,pizza,pizza,cheese|pizza,0,1.2531076947900177
+r020_d12,r020,9001912,Paneer Tikka Pizza Combo,345,1,0,pizza,pizza,paneer|pizza|spicy,1,2.0426503135637173
+r020_d13,r020,9001913,Chicken Pepperoni Pizza Combo,345,0,0,pizza,pizza,pizza,0,0.7142998131166889
+r020_d14,r020,9001914,Cheese Burst Pizza Combo,385,1,0,pizza,pizza,cheese|pizza,0,0.39151533001012684
+r020_d15,r020,9001915,Pasta Arrabbiata Combo,215,1,0,pizza,pasta,pasta|pizza|spicy,1,1.786895512836216
+r020_d16,r020,9001916,White Sauce Pasta Combo,255,1,0,pizza,pasta,cheese|pasta|pizza,0,0.3854520265355415
+r020_d17,r020,9001917,Mini Margherita Pizza,130,1,0,pizza,pizza,cheese|pizza,0,1.5608293924209697
+r020_d18,r020,9001918,Mini Farmhouse Pizza,190,1,0,pizza,pizza,cheese|pizza,0,0.5247362055484698
+r020_d19,r020,9001919,Mini Paneer Tikka Pizza,240,1,0,pizza,pizza,paneer|pizza|spicy,1,1.1759275736156733
+r020_d20,r020,9001920,Mini Chicken Pepperoni Pizza,255,0,0,pizza,pizza,pizza,0,3.051694116884634
+r020_d21,r020,9001921,Mini Cheese Burst Pizza,225,1,0,pizza,pizza,cheese|pizza,0,1.4839876257394342
+r020_d22,r020,9001922,Mini Pasta Arrabbiata,155,1,0,pizza,pasta,pasta|pizza|spicy,1,0.8796046490916755
+r020_d23,r020,9001923,Mini White Sauce Pasta,145,1,0,pizza,pasta,cheese|pasta|pizza,0,1.2926286250753074
+r021_d00,r021,9002000,Masala Maggi Bowl,80,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,1.2166559640700105
+r021_d01,r021,9002001,Cheese Maggi,95,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,1.732487403533507
+r021_d02,r021,9002002,Egg Maggi,100,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,0.8592212117075615
+r021_d03,r021,9002003,Bread Omelette,70,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.460644187779849
+r021_d04,r021,9002004,Veg Sandwich,65,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,1.5420598516173798
+r021_d05,r021,9002005,Grilled Cheese Sandwich,110,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.3227416594477082
+r021_d06,r021,9002006,Paneer Sandwich,115,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,0.7376667104414691
+r021_d07,r021,9002007,Chai,20,1,0,night_canteen,drink,drink|night_canteen,0,0.8586639821331071
+r021_d08,r021,9002008,Cold Coffee,70,1,0,night_canteen,drink,coffee|drink|night_canteen,0,1.7328836397348446
+r021_d09,r021,9002009,Samosa (2 pcs),45,1,0,night_canteen,snack,night_canteen|snack,0,1.67732461041295
+r021_d10,r021,9002010,Pav Bhaji,105,1,0,night_canteen,street,night_canteen|spicy|street,1,1.253787125495392
+r021_d11,r021,9002011,Aloo Tikki Burger,90,1,0,burgers,burger,burger|burgers,0,2.219270725990705
+r021_d12,r021,9002012,Veg Cheese Burger,145,1,0,burgers,burger,burger|burgers|cheese,0,1.7784715496407297
+r021_d13,r021,9002013,Chicken Burger,175,0,0,burgers,burger,burger|burgers,0,1.6445596240607827
+r021_d14,r021,9002014,Crispy Chicken Burger,200,0,0,burgers,burger,burger|burgers|fried,0,0.3816838051757221
+r021_d15,r021,9002015,Paneer Burger,140,1,0,burgers,burger,burger|burgers|paneer,0,1.2444836356723812
+r021_d16,r021,9002016,French Fries,90,1,0,burgers,side,burgers|side,0,1.1122186677641042
+r021_d17,r021,9002017,Chicken Nuggets,155,0,0,burgers,snack,burgers|fried|snack,0,2.420966487287513
+r021_d18,r021,9002018,Oreo Shake,140,1,0,burgers,drink,burgers|dessert|drink,0,0.17902443532372428
+r021_d19,r021,9002019,Cold Coffee Brew,120,1,0,burgers,drink,burgers|coffee|drink,0,0.9059323754338865
+r021_d20,r021,9002020,Choco Brownie,120,1,0,burgers,dessert,burgers|dessert,0,1.058137021462521
+r021_d21,r021,9002021,Masala Maggi Bowl Combo,100,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.5210336167726609
+r021_d22,r021,9002022,Cheese Maggi Combo,140,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,0.5772417709960468
+r021_d23,r021,9002023,Egg Maggi Combo,145,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,2.426466734463285
+r021_d24,r021,9002024,Bread Omelette Combo,90,0,0,night_canteen,egg,egg|late_night|night_canteen,0,1.3195984600726778
+r021_d25,r021,9002025,Veg Sandwich Combo,105,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,3.0568670048316706
+r021_d26,r021,9002026,Grilled Cheese Sandwich Combo,135,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,0.8962822489799714
+r021_d27,r021,9002027,Paneer Sandwich Combo,170,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,0.42917451093667897
+r021_d28,r021,9002028,Samosa (2 pcs) Combo,75,1,0,night_canteen,snack,night_canteen|snack,0,0.8233360278857438
+r021_d29,r021,9002029,Pav Bhaji Combo,140,1,0,night_canteen,street,night_canteen|spicy|street,1,0.7445365244866533
+r022_d00,r022,9002100,Chicken Biryani,250,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.4785307893903041
+r022_d01,r022,9002101,Mutton Biryani,295,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.3605919829840296
+r022_d02,r022,9002102,Veg Biryani,185,1,0,north_indian,biryani,biryani|north_indian|rice,0,3.8107998627930697
+r022_d03,r022,9002103,Paneer Butter Masala,210,1,0,north_indian,curry,curry|north_indian|paneer,0,2.1309382893099564
+r022_d04,r022,9002104,Dal Makhani,160,1,0,north_indian,curry,curry|dal|north_indian,0,0.5997182702757242
+r022_d05,r022,9002105,Butter Chicken,230,0,0,north_indian,curry,curry|north_indian,0,1.8171951205775565
+r022_d06,r022,9002106,Kadhai Paneer,225,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.0169554514423664
+r022_d07,r022,9002107,Chole Kulche,165,1,0,north_indian,street,chole|north_indian|street,0,0.881927614365397
+r022_d08,r022,9002108,Veg Thali,170,1,0,north_indian,thali,north_indian|thali,0,2.3180162726553566
+r022_d09,r022,9002109,Chicken Thali,245,0,0,north_indian,thali,north_indian|thali,0,0.5787607068000169
+r022_d10,r022,9002110,Rajma Chawal,130,1,0,north_indian,rice,comfort|north_indian|rice,0,1.7379225234139346
+r022_d11,r022,9002111,Aloo Paratha,95,1,0,north_indian,paratha,comfort|north_indian|paratha,0,1.5640824277745116
+r022_d12,r022,9002112,Paneer Paratha,135,1,0,north_indian,paratha,north_indian|paneer|paratha,0,0.5726998621534046
+r022_d13,r022,9002113,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,0.3748317767197634
+r022_d14,r022,9002114,Butter Naan,45,1,0,north_indian,bread,bread|north_indian|side,0,0.9511635351815
+r022_d15,r022,9002115,Chicken Tikka,230,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,0.16975971302256207
+r022_d16,r022,9002116,Paneer Tikka,215,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,1.959137628266199
+r022_d17,r022,9002117,Jeera Rice,110,1,1,north_indian,rice,jain|north_indian|rice,0,1.2415430567463008
+r022_d18,r022,9002118,Mix Veg,155,1,1,north_indian,curry,curry|jain|north_indian,0,2.3707901338983786
+r022_d19,r022,9002119,Lassi,75,1,0,north_indian,drink,drink|north_indian,0,1.190084410605972
+r022_d20,r022,9002120,Gulab Jamun,70,1,0,north_indian,dessert,dessert|north_indian,0,2.4839848384117773
+r022_d21,r022,9002121,Egg Curry,170,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,0.7005201762897035
+r022_d22,r022,9002122,Chicken Biryani Combo,240,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.3578994030174691
+r022_d23,r022,9002123,Mutton Biryani Combo,340,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.7888757195140069
+r022_d24,r022,9002124,Veg Biryani Combo,210,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.933769242421894
+r022_d25,r022,9002125,Paneer Butter Masala Combo,255,1,0,north_indian,curry,curry|north_indian|paneer,0,1.0559549656936957
+r022_d26,r022,9002126,Dal Makhani Combo,195,1,0,north_indian,curry,curry|dal|north_indian,0,1.2391078608580688
+r022_d27,r022,9002127,Butter Chicken Combo,300,0,0,north_indian,curry,curry|north_indian,0,0.6474157362707234
+r022_d28,r022,9002128,Kadhai Paneer Combo,240,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.317615380602826
+r022_d29,r022,9002129,Chole Kulche Combo,210,1,0,north_indian,street,chole|north_indian|street,0,1.0244479695310549
+r023_d00,r023,9002200,Quinoa Salad Bowl,240,1,1,healthy,salad,healthy|jain|salad,0,1.0678969164142513
+r023_d01,r023,9002201,Grilled Chicken Bowl,245,0,0,healthy,healthy,healthy,0,0.9919828380944948
+r023_d02,r023,9002202,Paneer Protein Bowl,260,1,0,healthy,healthy,healthy|paneer,0,0.8918509326767903
+r023_d03,r023,9002203,Fruit Bowl,125,1,1,healthy,healthy,dessert|healthy|jain,0,3.51696798364063
+r023_d04,r023,9002204,Smoothie,160,1,0,healthy,drink,drink|healthy,0,0.7910401439957163
+r023_d05,r023,9002205,Sprouts Chaat,105,1,0,healthy,healthy,healthy|street,0,1.3099474276042133
+r023_d06,r023,9002206,Egg White Wrap,185,0,0,healthy,healthy,egg|healthy|roll,0,1.0711690929189357
+r023_d07,r023,9002207,Hummus Platter,220,1,0,healthy,healthy,healthy,0,1.5945087868339995
+r023_d08,r023,9002208,Quinoa Salad Bowl Combo,245,1,1,healthy,salad,healthy|jain|salad,0,1.6935639377231888
+r023_d09,r023,9002209,Grilled Chicken Bowl Combo,305,0,0,healthy,healthy,healthy,0,1.2177693501944271
+r023_d10,r023,9002210,Paneer Protein Bowl Combo,270,1,0,healthy,healthy,healthy|paneer,0,0.690889174077098
+r023_d11,r023,9002211,Sprouts Chaat Combo,140,1,0,healthy,healthy,healthy|street,0,0.68830440374268
+r023_d12,r023,9002212,Egg White Wrap Combo,235,0,0,healthy,healthy,egg|healthy|roll,0,0.8088281194784611
+r023_d13,r023,9002213,Hummus Platter Combo,245,1,0,healthy,healthy,healthy,0,1.2137059875922565
+r023_d14,r023,9002214,Mini Quinoa Salad Bowl,165,1,1,healthy,salad,healthy|jain|salad,0,1.5329380893664668
+r023_d15,r023,9002215,Mini Grilled Chicken Bowl,185,0,0,healthy,healthy,healthy,0,0.7119291013039166
+r023_d16,r023,9002216,Mini Paneer Protein Bowl,160,1,0,healthy,healthy,healthy|paneer,0,2.2146359588474316
+r023_d17,r023,9002217,Mini Sprouts Chaat,75,1,0,healthy,healthy,healthy|street,0,0.8806981960147947
+r023_d18,r023,9002218,Mini Egg White Wrap,125,0,0,healthy,healthy,egg|healthy|roll,0,0.28243258094549667
+r023_d19,r023,9002219,Mini Hummus Platter,150,1,0,healthy,healthy,healthy,0,3.31516868158576
+r024_d00,r024,9002300,Chicken Biryani,220,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.7114879630636912
+r024_d01,r024,9002301,Mutton Biryani,280,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.36443907471056014
+r024_d02,r024,9002302,Veg Biryani,185,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.6512081577346284
+r024_d03,r024,9002303,Paneer Butter Masala,195,1,0,north_indian,curry,curry|north_indian|paneer,0,0.8276998966696509
+r024_d04,r024,9002304,Dal Makhani,180,1,0,north_indian,curry,curry|dal|north_indian,0,0.46728854155632704
+r024_d05,r024,9002305,Butter Chicken,255,0,0,north_indian,curry,curry|north_indian,0,0.8689451081742804
+r024_d06,r024,9002306,Kadhai Paneer,225,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,0.7751663512645581
+r024_d07,r024,9002307,Chole Kulche,150,1,0,north_indian,street,chole|north_indian|street,0,2.0526094823781778
+r024_d08,r024,9002308,Veg Thali,165,1,0,north_indian,thali,north_indian|thali,0,0.277810458860109
+r024_d09,r024,9002309,Chicken Thali,235,0,0,north_indian,thali,north_indian|thali,0,1.3954488741578202
+r024_d10,r024,9002310,Rajma Chawal,135,1,0,north_indian,rice,comfort|north_indian|rice,0,1.8019832241765874
+r024_d11,r024,9002311,Aloo Paratha,100,1,0,north_indian,paratha,comfort|north_indian|paratha,0,3.337604158274264
+r024_d12,r024,9002312,Paneer Paratha,115,1,0,north_indian,paratha,north_indian|paneer|paratha,0,1.567581140282068
+r024_d13,r024,9002313,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,0.5722617357016934
+r024_d14,r024,9002314,Butter Naan,50,1,0,north_indian,bread,bread|north_indian|side,0,0.8550974039372012
+r024_d15,r024,9002315,Chicken Tikka,225,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,1.152776330409706
+r024_d16,r024,9002316,Paneer Tikka,205,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,2.2666663752768534
+r024_d17,r024,9002317,Jeera Rice,125,1,1,north_indian,rice,jain|north_indian|rice,0,0.3435430442022198
+r024_d18,r024,9002318,Mix Veg,155,1,1,north_indian,curry,curry|jain|north_indian,0,1.3919630781195067
+r024_d19,r024,9002319,Lassi,65,1,0,north_indian,drink,drink|north_indian,0,0.39053606807421276
+r024_d20,r024,9002320,Gulab Jamun,55,1,0,north_indian,dessert,dessert|north_indian,0,0.7053699870386493
+r024_d21,r024,9002321,Egg Curry,150,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,0.4379948383952186
+r024_d22,r024,9002322,Veg Hakka Noodles,140,1,0,chinese,noodles,chinese|noodles,0,0.6458640210056831
+r024_d23,r024,9002323,Chicken Hakka Noodles,150,0,0,chinese,noodles,chinese|noodles,0,1.6249430785671855
+r024_d24,r024,9002324,Veg Fried Rice,125,1,0,chinese,rice,chinese|rice,0,0.7903938783962879
+r024_d25,r024,9002325,Chicken Fried Rice,150,0,0,chinese,rice,chinese|rice,0,0.6126600500624666
+r024_d26,r024,9002326,Chilli Paneer,210,1,0,chinese,paneer,chinese|paneer|spicy,1,0.5688532849140069
+r024_d27,r024,9002327,Chilli Chicken,205,0,0,chinese,spicy,chinese|spicy,1,0.49753753406360735
+r024_d28,r024,9002328,Veg Manchurian,155,1,0,chinese,chinese,chinese,0,1.5493405739871833
+r024_d29,r024,9002329,Schezwan Noodles,150,1,0,chinese,noodles,chinese|noodles|spicy,1,1.0151914615050226
+r025_d00,r025,9002400,Masala Maggi Bowl,80,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,0.46886819726659523
+r025_d01,r025,9002401,Cheese Maggi,80,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,1.8538574045245095
+r025_d02,r025,9002402,Egg Maggi,105,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,1.2305188969729448
+r025_d03,r025,9002403,Bread Omelette,55,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.9122734250032063
+r025_d04,r025,9002404,Veg Sandwich,75,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,0.6558380152261662
+r025_d05,r025,9002405,Grilled Cheese Sandwich,100,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,0.37811832207355944
+r025_d06,r025,9002406,Paneer Sandwich,110,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,1.7606084873281453
+r025_d07,r025,9002407,Chai,20,1,0,night_canteen,drink,drink|night_canteen,0,0.7608517823799156
+r025_d08,r025,9002408,Cold Coffee,70,1,0,night_canteen,drink,coffee|drink|night_canteen,0,0.42913581638383097
+r025_d09,r025,9002409,Samosa (2 pcs),40,1,0,night_canteen,snack,night_canteen|snack,0,0.645489512139373
+r025_d10,r025,9002410,Pav Bhaji,125,1,0,night_canteen,street,night_canteen|spicy|street,1,1.3119611140322816
+r025_d11,r025,9002411,Masala Maggi Bowl Combo,110,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,1.1539149608011745
+r025_d12,r025,9002412,Cheese Maggi Combo,125,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,0.5269991931709129
+r025_d13,r025,9002413,Egg Maggi Combo,140,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,1.9731157499754441
+r025_d14,r025,9002414,Bread Omelette Combo,100,0,0,night_canteen,egg,egg|late_night|night_canteen,0,0.4261098127142929
+r025_d15,r025,9002415,Veg Sandwich Combo,105,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,2.2588880016343738
+r025_d16,r025,9002416,Grilled Cheese Sandwich Combo,135,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.1242968509686027
+r025_d17,r025,9002417,Paneer Sandwich Combo,170,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,0.7943107230575679
+r025_d18,r025,9002418,Samosa (2 pcs) Combo,75,1,0,night_canteen,snack,night_canteen|snack,0,0.8594827922676199
+r025_d19,r025,9002419,Pav Bhaji Combo,145,1,0,night_canteen,street,night_canteen|spicy|street,1,1.0482889081983169
+r025_d20,r025,9002420,Mini Masala Maggi Bowl,55,1,0,night_canteen,maggi,comfort|late_night|maggi|night_canteen,0,1.3761333199674064
+r025_d21,r025,9002421,Mini Cheese Maggi,60,1,0,night_canteen,maggi,cheese|late_night|maggi|night_canteen,0,0.3443171896210581
+r025_d22,r025,9002422,Mini Egg Maggi,60,0,0,night_canteen,maggi,egg|late_night|maggi|night_canteen,0,0.633741552742595
+r025_d23,r025,9002423,Mini Bread Omelette,40,0,0,night_canteen,egg,egg|late_night|night_canteen,0,1.028328310253455
+r025_d24,r025,9002424,Mini Veg Sandwich,55,1,1,night_canteen,sandwich,jain|night_canteen|sandwich,0,2.0244619183292203
+r025_d25,r025,9002425,Mini Grilled Cheese Sandwich,80,1,0,night_canteen,sandwich,cheese|night_canteen|sandwich,0,1.9723611395281813
+r025_d26,r025,9002426,Mini Paneer Sandwich,85,1,0,night_canteen,sandwich,night_canteen|paneer|sandwich,0,2.5967778259452667
+r025_d27,r025,9002427,Mini Samosa (2 pcs),25,1,0,night_canteen,snack,night_canteen|snack,0,1.9092414440222132
+r025_d28,r025,9002428,Mini Pav Bhaji,75,1,0,night_canteen,street,night_canteen|spicy|street,1,0.607464264744648
+r026_d00,r026,9002500,Paneer Kathi Roll,155,1,0,rolls,roll,paneer|roll|rolls,0,1.9168996141204053
+r026_d01,r026,9002501,Paneer Tikka Wrap,175,1,0,rolls,roll,paneer|roll|rolls|spicy,1,1.7937195827505115
+r026_d02,r026,9002502,Chicken Kathi Roll,170,0,0,rolls,roll,roll|rolls,0,0.8849101923670765
+r026_d03,r026,9002503,Egg Roll,100,0,0,rolls,roll,egg|roll|rolls,0,1.3523302303673796
+r026_d04,r026,9002504,Double Egg Chicken Roll,195,0,0,rolls,roll,egg|roll|rolls,0,0.7584208846383484
+r026_d05,r026,9002505,Aloo Tikki Roll,85,1,1,rolls,roll,jain|roll|rolls,0,0.40849994419820296
+r026_d06,r026,9002506,Mushroom Roll,135,1,0,rolls,roll,roll|rolls,0,0.9309950650691231
+r026_d07,r026,9002507,Mutton Seekh Roll,210,0,0,rolls,roll,roll|rolls|spicy,1,0.8983521831685303
+r026_d08,r026,9002508,Veg Seekh Roll,130,1,0,rolls,roll,roll|rolls,0,0.7378891878777795
+r026_d09,r026,9002509,Chilli Paneer Roll,145,1,0,rolls,roll,chinese|paneer|roll|rolls|spicy,1,1.379578725942881
+r026_d10,r026,9002510,Masala Fries,85,1,0,rolls,side,rolls|side|snack,0,0.8677359184942014
+r026_d11,r026,9002511,Cold Coffee,85,1,0,rolls,drink,coffee|drink|rolls,0,1.2624881809640507
+r026_d12,r026,9002512,Coke,45,1,0,rolls,drink,drink|rolls,0,1.5700035484254693
+r026_d13,r026,9002513,Quinoa Salad Bowl,250,1,1,healthy,salad,healthy|jain|salad,0,4.187781336559247
+r026_d14,r026,9002514,Grilled Chicken Bowl,255,0,0,healthy,healthy,healthy,0,0.9402614965139084
+r026_d15,r026,9002515,Paneer Protein Bowl,245,1,0,healthy,healthy,healthy|paneer,0,2.043846934318926
+r026_d16,r026,9002516,Fruit Bowl,120,1,1,healthy,healthy,dessert|healthy|jain,0,1.1438279142362988
+r026_d17,r026,9002517,Smoothie,155,1,0,healthy,drink,drink|healthy,0,1.1843256257949073
+r026_d18,r026,9002518,Sprouts Chaat,120,1,0,healthy,healthy,healthy|street,0,0.9478185086562922
+r026_d19,r026,9002519,Egg White Wrap,205,0,0,healthy,healthy,egg|healthy|roll,0,1.084451220109276
+r026_d20,r026,9002520,Hummus Platter,195,1,0,healthy,healthy,healthy,0,0.8724485042307475
+r026_d21,r026,9002521,Paneer Kathi Roll Combo,175,1,0,rolls,roll,paneer|roll|rolls,0,1.8096240521527065
+r026_d22,r026,9002522,Paneer Tikka Wrap Combo,215,1,0,rolls,roll,paneer|roll|rolls|spicy,1,0.6468705649805726
+r026_d23,r026,9002523,Chicken Kathi Roll Combo,170,0,0,rolls,roll,roll|rolls,0,0.40640639721256605
+r026_d24,r026,9002524,Egg Roll Combo,140,0,0,rolls,roll,egg|roll|rolls,0,0.7242006328325341
+r026_d25,r026,9002525,Double Egg Chicken Roll Combo,225,0,0,rolls,roll,egg|roll|rolls,0,0.6813344110632777
+r026_d26,r026,9002526,Aloo Tikki Roll Combo,130,1,1,rolls,roll,jain|roll|rolls,0,0.7239812956143544
+r026_d27,r026,9002527,Mushroom Roll Combo,155,1,0,rolls,roll,roll|rolls,0,0.9186617373262339
+r026_d28,r026,9002528,Mutton Seekh Roll Combo,275,0,0,rolls,roll,roll|rolls|spicy,1,0.7255053714236485
+r026_d29,r026,9002529,Veg Seekh Roll Combo,175,1,0,rolls,roll,roll|rolls,0,0.911056852400316
+r027_d00,r027,9002600,Masala Dosa,105,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.2790622719472
+r027_d01,r027,9002601,Plain Dosa,90,1,1,south_indian,dosa,dosa|jain|south_indian,0,4.156876413168598
+r027_d02,r027,9002602,Mysore Masala Dosa,125,1,0,south_indian,dosa,dosa|south_indian|spicy,1,1.129957370990949
+r027_d03,r027,9002603,Idli Sambar,80,1,0,south_indian,idli,comfort|idli|south_indian,0,0.7437570789663769
+r027_d04,r027,9002604,Medu Vada,75,1,0,south_indian,vada,south_indian|vada,0,0.24777781914170932
+r027_d05,r027,9002605,Uttapam,115,1,0,south_indian,dosa,dosa|south_indian,0,3.1322277022837675
+r027_d06,r027,9002606,Paneer Dosa,150,1,0,south_indian,dosa,dosa|paneer|south_indian,0,1.1686914616566335
+r027_d07,r027,9002607,Filter Coffee,50,1,0,south_indian,drink,coffee|drink|south_indian,0,0.9063116024409521
+r027_d08,r027,9002608,Curd Rice,110,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.25526786294453985
+r027_d09,r027,9002609,Chicken Chettinad,240,0,0,south_indian,curry,curry|south_indian|spicy,1,0.93435292711434
+r027_d10,r027,9002610,Egg Dosa,135,0,0,south_indian,dosa,dosa|egg|south_indian,0,1.078917286912415
+r027_d11,r027,9002611,Masala Dosa Combo,170,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.7282902037673682
+r027_d12,r027,9002612,Plain Dosa Combo,115,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.4479698057157969
+r027_d13,r027,9002613,Mysore Masala Dosa Combo,155,1,0,south_indian,dosa,dosa|south_indian|spicy,1,0.43231028429616336
+r027_d14,r027,9002614,Idli Sambar Combo,100,1,0,south_indian,idli,comfort|idli|south_indian,0,3.170114529574781
+r027_d15,r027,9002615,Medu Vada Combo,100,1,0,south_indian,vada,south_indian|vada,0,1.0603111422716163
+r027_d16,r027,9002616,Uttapam Combo,165,1,0,south_indian,dosa,dosa|south_indian,0,0.7279205407819892
+r027_d17,r027,9002617,Paneer Dosa Combo,210,1,0,south_indian,dosa,dosa|paneer|south_indian,0,1.0227692908591783
+r027_d18,r027,9002618,Curd Rice Combo,155,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.981670557131334
+r027_d19,r027,9002619,Chicken Chettinad Combo,280,0,0,south_indian,curry,curry|south_indian|spicy,1,0.4209727217323019
+r027_d20,r027,9002620,Egg Dosa Combo,160,0,0,south_indian,dosa,dosa|egg|south_indian,0,1.7311301002676593
+r027_d21,r027,9002621,Mini Masala Dosa,80,1,1,south_indian,dosa,dosa|jain|south_indian,0,0.8924959466354668
+r027_d22,r027,9002622,Mini Plain Dosa,60,1,1,south_indian,dosa,dosa|jain|south_indian,0,1.0690926067730804
+r027_d23,r027,9002623,Mini Mysore Masala Dosa,85,1,0,south_indian,dosa,dosa|south_indian|spicy,1,2.426466779311137
+r027_d24,r027,9002624,Mini Idli Sambar,55,1,0,south_indian,idli,comfort|idli|south_indian,0,0.45517109421733526
+r027_d25,r027,9002625,Mini Medu Vada,55,1,0,south_indian,vada,south_indian|vada,0,0.6282663276765199
+r027_d26,r027,9002626,Mini Uttapam,70,1,0,south_indian,dosa,dosa|south_indian,0,1.2071852524432745
+r027_d27,r027,9002627,Mini Paneer Dosa,105,1,0,south_indian,dosa,dosa|paneer|south_indian,0,1.7086669238551988
+r027_d28,r027,9002628,Mini Curd Rice,75,1,1,south_indian,rice,comfort|jain|rice|south_indian,0,0.6897900993196271
+r027_d29,r027,9002629,Mini Chicken Chettinad,155,0,0,south_indian,curry,curry|south_indian|spicy,1,0.71220944321174
+r028_d00,r028,9002700,Aloo Tikki Burger,85,1,0,burgers,burger,burger|burgers,0,3.898479176498693
+r028_d01,r028,9002701,Veg Cheese Burger,135,1,0,burgers,burger,burger|burgers|cheese,0,1.043156775075362
+r028_d02,r028,9002702,Chicken Burger,170,0,0,burgers,burger,burger|burgers,0,0.6271537477733606
+r028_d03,r028,9002703,Crispy Chicken Burger,190,0,0,burgers,burger,burger|burgers|fried,0,0.5303103252303512
+r028_d04,r028,9002704,Paneer Burger,150,1,0,burgers,burger,burger|burgers|paneer,0,0.9170707764368111
+r028_d05,r028,9002705,French Fries,80,1,0,burgers,side,burgers|side,0,1.6574432024339523
+r028_d06,r028,9002706,Chicken Nuggets,140,0,0,burgers,snack,burgers|fried|snack,0,5.39645028105801
+r028_d07,r028,9002707,Oreo Shake,125,1,0,burgers,drink,burgers|dessert|drink,0,0.8297811066057731
+r028_d08,r028,9002708,Cold Coffee Brew,125,1,0,burgers,drink,burgers|coffee|drink,0,1.044157755817947
+r028_d09,r028,9002709,Choco Brownie,120,1,0,burgers,dessert,burgers|dessert,0,2.783349489744927
+r028_d10,r028,9002710,Aloo Tikki Burger Combo,125,1,0,burgers,burger,burger|burgers,0,1.195003987791195
+r028_d11,r028,9002711,Veg Cheese Burger Combo,175,1,0,burgers,burger,burger|burgers|cheese,0,1.1347361156020521
+r028_d12,r028,9002712,Chicken Burger Combo,210,0,0,burgers,burger,burger|burgers,0,2.4046711496206448
+r028_d13,r028,9002713,Crispy Chicken Burger Combo,200,0,0,burgers,burger,burger|burgers|fried,0,1.05893472151732
+r028_d14,r028,9002714,Paneer Burger Combo,195,1,0,burgers,burger,burger|burgers|paneer,0,0.5542997978806168
+r028_d15,r028,9002715,Chicken Nuggets Combo,185,0,0,burgers,snack,burgers|fried|snack,0,2.0703759621939866
+r028_d16,r028,9002716,Mini Aloo Tikki Burger,65,1,0,burgers,burger,burger|burgers,0,0.3847321883796048
+r028_d17,r028,9002717,Mini Veg Cheese Burger,85,1,0,burgers,burger,burger|burgers|cheese,0,1.8391603388574793
+r028_d18,r028,9002718,Mini Chicken Burger,105,0,0,burgers,burger,burger|burgers,0,0.9952685196626545
+r028_d19,r028,9002719,Mini Crispy Chicken Burger,125,0,0,burgers,burger,burger|burgers|fried,0,0.8348871183221973
+r028_d20,r028,9002720,Mini Paneer Burger,115,1,0,burgers,burger,burger|burgers|paneer,0,0.8224900727303214
+r028_d21,r028,9002721,Mini Chicken Nuggets,100,0,0,burgers,snack,burgers|fried|snack,0,0.9149888105132548
+r029_d00,r029,9002800,Veg Hakka Noodles,130,1,0,chinese,noodles,chinese|noodles,0,0.8330546291826247
+r029_d01,r029,9002801,Chicken Hakka Noodles,160,0,0,chinese,noodles,chinese|noodles,0,1.0569764461426923
+r029_d02,r029,9002802,Veg Fried Rice,125,1,0,chinese,rice,chinese|rice,0,1.3313867608258099
+r029_d03,r029,9002803,Chicken Fried Rice,165,0,0,chinese,rice,chinese|rice,0,1.024101984563614
+r029_d04,r029,9002804,Chilli Paneer,210,1,0,chinese,paneer,chinese|paneer|spicy,1,0.3098430754086177
+r029_d05,r029,9002805,Chilli Chicken,200,0,0,chinese,spicy,chinese|spicy,1,1.178546980424777
+r029_d06,r029,9002806,Veg Manchurian,155,1,0,chinese,chinese,chinese,0,1.1075010443486337
+r029_d07,r029,9002807,Schezwan Noodles,155,1,0,chinese,noodles,chinese|noodles|spicy,1,1.4897557860497825
+r029_d08,r029,9002808,Spring Rolls,140,1,0,chinese,snack,chinese|snack,0,1.3369479626344334
+r029_d09,r029,9002809,Honey Chilli Potato,160,1,0,chinese,snack,chinese|snack,0,0.2823483652814266
+r029_d10,r029,9002810,Hot and Sour Soup,115,1,0,chinese,soup,chinese|soup|spicy,1,2.0813926225093695
+r029_d11,r029,9002811,Veg Hakka Noodles Combo,175,1,0,chinese,noodles,chinese|noodles,0,0.5899099054200443
+r029_d12,r029,9002812,Chicken Hakka Noodles Combo,195,0,0,chinese,noodles,chinese|noodles,0,1.675845517993627
+r029_d13,r029,9002813,Veg Fried Rice Combo,195,1,0,chinese,rice,chinese|rice,0,0.5911615465351022
+r029_d14,r029,9002814,Chicken Fried Rice Combo,225,0,0,chinese,rice,chinese|rice,0,1.5657473198495975
+r029_d15,r029,9002815,Chilli Paneer Combo,220,1,0,chinese,paneer,chinese|paneer|spicy,1,0.511505694233677
+r029_d16,r029,9002816,Chilli Chicken Combo,260,0,0,chinese,spicy,chinese|spicy,1,1.4150954438281356
+r029_d17,r029,9002817,Veg Manchurian Combo,205,1,0,chinese,chinese,chinese,0,1.1408241688228011
+r029_d18,r029,9002818,Schezwan Noodles Combo,190,1,0,chinese,noodles,chinese|noodles|spicy,1,2.4277559696923916
+r029_d19,r029,9002819,Spring Rolls Combo,155,1,0,chinese,snack,chinese|snack,0,0.7030041684601415
+r029_d20,r029,9002820,Honey Chilli Potato Combo,175,1,0,chinese,snack,chinese|snack,0,1.6944740820676212
+r029_d21,r029,9002821,Hot and Sour Soup Combo,155,1,0,chinese,soup,chinese|soup|spicy,1,0.4555826864126915
+r029_d22,r029,9002822,Mini Veg Hakka Noodles,85,1,0,chinese,noodles,chinese|noodles,0,1.0198108155595547
+r029_d23,r029,9002823,Mini Chicken Hakka Noodles,115,0,0,chinese,noodles,chinese|noodles,0,0.7939537522159954
+r029_d24,r029,9002824,Mini Veg Fried Rice,90,1,0,chinese,rice,chinese|rice,0,0.6805012415195606
+r029_d25,r029,9002825,Mini Chicken Fried Rice,120,0,0,chinese,rice,chinese|rice,0,0.835602092887069
+r029_d26,r029,9002826,Mini Chilli Paneer,120,1,0,chinese,paneer,chinese|paneer|spicy,1,1.3298642115051846
+r029_d27,r029,9002827,Mini Chilli Chicken,155,0,0,chinese,spicy,chinese|spicy,1,0.9037603511317883
+r029_d28,r029,9002828,Mini Veg Manchurian,125,1,0,chinese,chinese,chinese,0,1.2662073857972502
+r029_d29,r029,9002829,Mini Schezwan Noodles,110,1,0,chinese,noodles,chinese|noodles|spicy,1,1.4819678555150917
+r030_d00,r030,9002900,Chicken Biryani,240,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,1.1899737946173898
+r030_d01,r030,9002901,Mutton Biryani,255,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.882126901902973
+r030_d02,r030,9002902,Veg Biryani,190,1,0,north_indian,biryani,biryani|north_indian|rice,0,0.8005415028927854
+r030_d03,r030,9002903,Paneer Butter Masala,180,1,0,north_indian,curry,curry|north_indian|paneer,0,1.6873523099615646
+r030_d04,r030,9002904,Dal Makhani,170,1,0,north_indian,curry,curry|dal|north_indian,0,0.690930773020996
+r030_d05,r030,9002905,Butter Chicken,250,0,0,north_indian,curry,curry|north_indian,0,0.5279869836933332
+r030_d06,r030,9002906,Kadhai Paneer,205,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,1.5494457299664837
+r030_d07,r030,9002907,Chole Kulche,155,1,0,north_indian,street,chole|north_indian|street,0,2.351838507924134
+r030_d08,r030,9002908,Veg Thali,170,1,0,north_indian,thali,north_indian|thali,0,1.5448283485783467
+r030_d09,r030,9002909,Chicken Thali,225,0,0,north_indian,thali,north_indian|thali,0,0.7602666983002884
+r030_d10,r030,9002910,Rajma Chawal,120,1,0,north_indian,rice,comfort|north_indian|rice,0,0.29977117946206977
+r030_d11,r030,9002911,Aloo Paratha,95,1,0,north_indian,paratha,comfort|north_indian|paratha,0,0.5282762994885327
+r030_d12,r030,9002912,Paneer Paratha,130,1,0,north_indian,paratha,north_indian|paneer|paratha,0,0.3919105110804925
+r030_d13,r030,9002913,Tandoori Roti,20,1,0,north_indian,bread,bread|north_indian|side,0,1.8491158487506365
+r030_d14,r030,9002914,Butter Naan,45,1,0,north_indian,bread,bread|north_indian|side,0,0.5055271418705293
+r030_d15,r030,9002915,Chicken Tikka,220,0,0,north_indian,tandoor,north_indian|spicy|tandoor,1,0.8522732220144531
+r030_d16,r030,9002916,Paneer Tikka,200,1,0,north_indian,tandoor,north_indian|paneer|spicy|tandoor,1,0.39431245640570983
+r030_d17,r030,9002917,Jeera Rice,110,1,1,north_indian,rice,jain|north_indian|rice,0,0.7633930603837056
+r030_d18,r030,9002918,Mix Veg,165,1,1,north_indian,curry,curry|jain|north_indian,0,0.7169541098823583
+r030_d19,r030,9002919,Lassi,65,1,0,north_indian,drink,drink|north_indian,0,1.4358574060007379
+r030_d20,r030,9002920,Gulab Jamun,55,1,0,north_indian,dessert,dessert|north_indian,0,1.4498542165663675
+r030_d21,r030,9002921,Egg Curry,170,0,0,north_indian,curry,curry|egg|north_indian|spicy,1,1.019611895657349
+r030_d22,r030,9002922,Chicken Biryani Combo,285,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.7543476785644813
+r030_d23,r030,9002923,Mutton Biryani Combo,360,0,0,north_indian,biryani,biryani|north_indian|rice|spicy,1,0.6260906733358824
+r030_d24,r030,9002924,Veg Biryani Combo,220,1,0,north_indian,biryani,biryani|north_indian|rice,0,1.3925202890113224
+r030_d25,r030,9002925,Paneer Butter Masala Combo,255,1,0,north_indian,curry,curry|north_indian|paneer,0,2.0425181259485745
+r030_d26,r030,9002926,Dal Makhani Combo,210,1,0,north_indian,curry,curry|dal|north_indian,0,0.6909903536249598
+r030_d27,r030,9002927,Butter Chicken Combo,290,0,0,north_indian,curry,curry|north_indian,0,0.8266515332993849
+r030_d28,r030,9002928,Kadhai Paneer Combo,260,1,0,north_indian,curry,curry|north_indian|paneer|spicy,1,0.5187971930453015
+r030_d29,r030,9002929,Chole Kulche Combo,205,1,0,north_indian,street,chole|north_indian|street,0,0.31571899469000275
+r031_d00,r031,9003000,Belgian Waffle,129,1,0,desserts,waffle,dessert|desserts|waffle,0,1.0
+r031_d01,r031,9003001,Chocolate Waffle,159,1,0,desserts,waffle,dessert|desserts|waffle,0,1.0
+r031_d02,r031,9003002,Strawberry Cream Waffle,169,1,0,desserts,waffle,dessert|desserts|waffle,0,1.0
+r031_d03,r031,9003003,Tiramisu Jar,169,1,0,desserts,tiramisu,coffee|dessert|desserts|tiramisu,0,1.0
+r031_d04,r031,9003004,Chocolate Truffle Cake,139,1,0,desserts,cake,cake|dessert|desserts,0,1.0
+r031_d05,r031,9003005,Red Velvet Cake,149,1,0,desserts,cake,cake|dessert|desserts,0,1.0
+r031_d06,r031,9003006,Blueberry Cheesecake,179,1,0,desserts,cheesecake,cheesecake|dessert|desserts,0,1.0
+r031_d07,r031,9003007,Chocolate Mousse,119,1,0,desserts,mousse,dessert|desserts|mousse,0,1.0
+r031_d08,r031,9003008,Banana Pancakes,139,1,0,desserts,pancake,dessert|desserts|pancake,0,1.0
+r031_d09,r031,9003009,Greek Yogurt Parfait,129,1,0,desserts,parfait,dessert|desserts|healthy|parfait,0,1.0

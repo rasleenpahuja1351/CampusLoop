@@ -1,0 +1,32 @@
+id,swiggy_id,name,lat,lng,cuisine,cuisines,rating,opens_at,closes_at,partner_flash,delivery_fee,packaging_fee,eta_min
+r001,400000,Punjabi Dhaba,28.5528,77.1985,north_indian,north_indian|rolls,4.4,11:00,23:00,True,40,20,26
+r002,400137,Momo Nation,28.5512,77.188,momos,momos|chinese,4.2,11:00,23:00,True,40,20,25
+r003,400274,Roll Junction,28.553899,77.204209,rolls,rolls|chinese,4.3,11:00,23:30,True,40,20,21
+r004,400411,Night Canteen,28.548729,77.198472,night_canteen,night_canteen,4.1,11:00,02:00,False,40,20,26
+r005,400548,Brew Bros,28.555267,77.203676,burgers,burgers|night_canteen,4.0,11:00,00:00,True,40,20,28
+r006,400685,Biryani House,28.52553,77.190222,north_indian,north_indian,4.3,11:00,23:30,True,40,20,32
+r007,400822,Dosa Corner,28.533552,77.176724,south_indian,south_indian,4.2,11:00,22:30,True,40,20,26
+r008,400959,Pizza Point,28.546474,77.186042,pizza,pizza,4.0,11:00,00:30,True,40,20,31
+r009,401096,Burger Bay,28.557363,77.183712,burgers,burgers,3.9,11:00,00:00,False,40,20,24
+r010,401233,Wok Express,28.553628,77.194593,chinese,chinese,4.1,11:00,23:00,True,40,20,20
+r011,401370,Green Bowl,28.536299,77.213612,healthy,healthy,4.4,11:00,22:30,True,40,20,20
+r012,401507,Sharma Ji Ki Rasoi,28.53305,77.180634,north_indian,north_indian|south_indian,4.0,11:00,23:00,True,40,20,30
+r013,401644,Tibetan Kitchen,28.545231,77.198532,momos,momos,4.5,11:00,22:30,True,40,20,27
+r014,401781,Kathi Club,28.545232,77.200067,rolls,rolls,4.1,11:00,00:00,True,40,20,33
+r015,401918,Hauz Khas Cafe,28.540909,77.199069,pizza,pizza|burgers,4.2,11:00,01:00,False,40,20,19
+r016,402055,Chaat Street,28.527762,77.193256,night_canteen,night_canteen|north_indian,4.0,11:00,22:30,True,40,20,31
+r017,402192,Madras Cafe,28.532527,77.210706,south_indian,south_indian,4.3,11:00,22:30,True,40,20,31
+r018,402329,Dragon Bowl,28.543974,77.187389,chinese,chinese|momos,3.9,11:00,23:30,True,40,20,34
+r019,402466,Tandoor Tales,28.54752,77.184217,north_indian,north_indian,4.2,11:00,23:00,True,40,20,34
+r020,402603,Slice of Italy,28.547235,77.175874,pizza,pizza,4.1,11:00,23:30,True,40,20,37
+r021,402740,Campus Bites,28.559778,77.19586,night_canteen,night_canteen|burgers,3.8,11:00,01:30,False,40,20,25
+r022,402877,Paratha Junction,28.550373,77.209032,north_indian,north_indian,4.0,11:00,23:00,True,40,20,37
+r023,403014,Fit Fuel,28.543859,77.176637,healthy,healthy,4.3,11:00,22:00,True,40,20,28
+r024,403151,Spice Route,28.544081,77.199249,north_indian,north_indian|chinese,4.1,11:00,23:30,True,40,20,22
+r025,403288,Maggi Point,28.548274,77.169202,night_canteen,night_canteen,4.0,11:00,03:00,False,40,20,29
+r026,403425,Wrap It Up,28.545399,77.184754,rolls,rolls|healthy,4.2,11:00,23:00,True,40,20,25
+r027,403562,Udupi Express,28.5582,77.175299,south_indian,south_indian,4.1,11:00,22:30,True,40,20,32
+r028,403699,Burger Singh,28.541139,77.209192,burgers,burgers,4.0,11:00,00:30,True,40,20,35
+r029,403836,Chowman,28.551733,77.189025,chinese,chinese,4.2,11:00,23:00,True,40,20,26
+r030,403973,Amritsari Kulcha Co,28.540173,77.194063,north_indian,north_indian,4.4,11:00,23:00,True,40,20,30
+r031,404110,The Eggless Oven,28.5462,77.1935,desserts,desserts,4.3,11:00,00:30,False,40,20,22

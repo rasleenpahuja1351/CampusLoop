@@ -1,0 +1,43 @@
+# Render Blueprint: free web service for the API. Connect the repo in Render > Blueprints.
+services:
+  - type: web
+    name: campusloop-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ENV
+        value: demo
+      - key: ML_MODE
+        value: remote          # SASRec/LightGBM run on the Hugging Face Space; free Render RAM is 512 MB
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ML_SERVICE_URL
+        sync: false
+      - key: ML_SERVICE_TOKEN
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: JOB_TOKEN
+        generateValue: true
+      - key: TOKEN_ENC_KEY
+        sync: false
+      - key: PUBLIC_WEB_URL
+        sync: false
+      - key: SWIGGY_OAUTH_REDIRECT_URI
+        sync: false
+      - key: ALLOW_REAL_ORDERS
+        value: "false"

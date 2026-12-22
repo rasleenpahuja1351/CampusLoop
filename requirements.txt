@@ -1,0 +1,17 @@
+# CampusLoop API (Render free web service). Light on purpose: SASRec/LightGBM run in the
+# ML service (requirements-ml.txt) unless ML_MODE=local, which needs both files.
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+pydantic==2.14.4
+pydantic-settings==2.16.4
+httpx==0.29.0
+mcp==2.4.0
+PyJWT[crypto]==2.15.1
+cryptography==51.0.1
+python-dateutil==4.0.0
+python-multipart==0.0.37
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0

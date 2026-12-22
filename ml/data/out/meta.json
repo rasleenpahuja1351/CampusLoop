@@ -1,0 +1,14 @@
+{
+  "start": "2026-09-21",
+  "demo_date": "2026-12-20",
+  "seed": 42,
+  "counts": {
+    "hostels": 12,
+    "restaurants": 31,
+    "dishes": 858,
+    "users": 2000,
+    "orders": 58572,
+    "sales_rows": 76320,
+    "deal_outcomes": 400
+  }
+}

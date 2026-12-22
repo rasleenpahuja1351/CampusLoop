@@ -1,0 +1,1 @@
+{"started_at": "2026-12-20T09:48:54", "models": {"sasrec": {"new": 0.398, "old": null, "promoted": true}, "leftover": {"new": 0.6253796055715284, "old": null, "promoted": true}, "window_demand": {"new": 1.8369924742937722, "old": null, "promoted": true}}, "finished_at": "2026-12-20T09:50:04"}
