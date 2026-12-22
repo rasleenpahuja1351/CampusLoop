@@ -8,7 +8,7 @@ COPY requirements.txt requirements-ml.txt ./
 # docker build --build-arg BUILD_ML=1 . adds PyTorch too, for a bigger host.
 ARG BUILD_ML=0
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
-RUN pip install --no-cache-dir -r requirements.txt lightgbm==4.7.0 && \
+RUN pip install --no-cache-dir -r requirements.txt && \
     if [ "$BUILD_ML" = "1" ]; then pip install --no-cache-dir -r requirements-ml.txt; fi
 COPY app ./app
 COPY ml ./ml
