@@ -29,6 +29,14 @@ async def lifespan(app: FastAPI):
     if settings.demo_mode and settings.env == "demo" and settings.demo_clock_start:
         from app.clock import clock
         clock.set_hhmm(settings.demo_clock_start)
+        # Free hosts restart after sleeping, so open tonight's windows and deals on every start.
+        try:
+            from app.db import SessionLocal
+            from app.services import jobs as job_service
+            with SessionLocal() as db:
+                log.info("demo start: %s", job_service.tick(db))
+        except Exception:  # noqa: BLE001
+            log.exception("demo start jobs failed; the API still starts")
     yield
 
 

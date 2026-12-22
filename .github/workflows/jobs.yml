@@ -1,0 +1,27 @@
+# Scheduled jobs for the free Render API (which sleeps; no in-process timers).
+# Repo secrets: API_URL (e.g. https://campusloop-api.onrender.com) and JOB_TOKEN.
+name: campusloop-jobs
+on:
+  schedule:
+    # GitHub cron is UTC and best-effort (can run a few minutes late). IST = UTC+5:30.
+    - cron: "*/5 11-20 * * *"   # every 5 min, 4:30 PM – 2:25 AM IST: windows, 8 PM forecast, alerts, deal states
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "tick | forecast | alerts | deal_tick | open_windows | open_deal_windows | windows_tick | zones"
+        default: tick
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      API_URL: ${{ secrets.API_URL }}   # not set yet = every step is skipped
+    steps:
+      - name: Wake the API (Render free sleeps after idling)
+        if: env.API_URL != ''
+        run: curl -fsS --retry 6 --retry-delay 10 "${{ secrets.API_URL }}/health"
+      - name: Run job
+        if: env.API_URL != ''
+        run: |
+          JOB="${{ github.event.inputs.job || 'tick' }}"
+          if [ "$JOB" = "tick" ]; then URL="${{ secrets.API_URL }}/api/v1/jobs/tick"; else URL="${{ secrets.API_URL }}/api/v1/jobs/run/$JOB"; fi
+          curl -fsS -X POST -H "X-Job-Token: ${{ secrets.JOB_TOKEN }}" "$URL"

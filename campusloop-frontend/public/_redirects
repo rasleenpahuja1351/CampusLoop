@@ -1,0 +1,2 @@
+# Invite links: /j/<code> is served by the static /j/ page, which reads the code from the URL.
+/j/*   /j/index.html   200

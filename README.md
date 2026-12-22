@@ -58,6 +58,25 @@ Rahul Chicken Biryani ₹220 + ₹20 = **₹240**, Priya Paneer Kathi Roll ₹14
 
 ---
 
+## Put it online: website on Vercel, backend on Render
+
+The backend files are at the top of this repo and the website is in `campusloop-frontend/`. Do the backend first.
+
+1. **Render** (backend): New → Blueprint → this repo → Apply. `render.yaml` fills in the settings.
+   For real AI replies, add `GROQ_API_KEY` later under Environment. Without it, Budieee uses built-in replies.
+   When it is live, copy its address, for example `https://campusloop-api.onrender.com`. Opening that address with `/health` should show `"ok":true`.
+2. **Vercel** (website): Add New → Project → import this repo, then set:
+   * **Root Directory**: `campusloop-frontend`
+   * **Environment Variable**: `NEXT_PUBLIC_API_URL` = the Render address, with no `/` at the end
+   * Leave everything else as it is and press **Deploy**.
+
+If you change `NEXT_PUBLIC_API_URL` later, redeploy on Vercel, because the address is built into the site.
+
+On Render's free plan the backend sleeps when idle, so open the site a few minutes before a demo. Orders and changes reset when it restarts.
+PyTorch is too heavy for that plan, so online the dish picks use popularity instead of SASRec. Flash Deals and Community Orders use the LightGBM models as normal.
+
+---
+
 ## Architecture
 
 ```
