@@ -1,0 +1,60 @@
+# Nightly retrain at 3 AM IST: SASRec + both LightGBM forecasters on the day's orders and on
+# accepted suggestions. A model is promoted only if its offline metric did not drop; the new
+# weights are pushed to the Hugging Face Space, which restarts with them.
+# Secrets: API_URL, JOB_TOKEN, HF_TOKEN (write), HF_SPACE (e.g. yourname/campusloop-ml).
+name: campusloop-retrain
+on:
+  schedule:
+    - cron: "30 21 * * *"   # 21:30 UTC = 3:00 AM IST
+  workflow_dispatch:
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HF_SPACE: ${{ secrets.HF_SPACE }}   # not set yet = every step is skipped
+    steps:
+      - uses: actions/checkout@v4
+        if: env.HF_SPACE != ''
+      - uses: actions/setup-python@v5
+        if: env.HF_SPACE != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-ml.txt huggingface_hub
+        if: env.HF_SPACE != ''
+      - name: Pull feedback (new orders + accepted suggestions)
+        if: env.HF_SPACE != ''
+        run: |
+          curl -fsS --retry 5 --retry-delay 10 -H "X-Job-Token: ${{ secrets.JOB_TOKEN }}" \
+            "${{ secrets.API_URL }}/api/v1/jobs/export/feedback.csv" -o feedback.csv || echo "user_id,dish_id" > feedback.csv
+      - name: Train and promote
+        if: env.HF_SPACE != ''
+        run: python -m ml.train_all --feedback feedback.csv | tee train.log
+      - name: Report to the API
+        if: env.HF_SPACE != ''
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          lines = pathlib.Path("ml/artifacts/model_runs.jsonl").read_text().strip().splitlines()
+          pathlib.Path("report.json").write_text(lines[-1])
+          PY
+          curl -fsS -X POST -H "Content-Type: application/json" -H "X-Job-Token: ${{ secrets.JOB_TOKEN }}" \
+            --data @report.json "${{ secrets.API_URL }}/api/v1/jobs/model_runs" || true
+      - name: Push weights to the Hugging Face Space
+        if: env.HF_SPACE != ''
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          HfApi(token=os.environ["HF_TOKEN"]).upload_folder(
+              folder_path="ml/artifacts", path_in_repo="ml/artifacts", repo_id="${{ secrets.HF_SPACE }}",
+              repo_type="space", commit_message="nightly retrain")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: env.HF_SPACE != ''
+        with:
+          name: models
+          path: ml/artifacts

@@ -58,6 +58,24 @@ Rahul Chicken Biryani ₹220 + ₹20 = **₹240**, Priya Paneer Kathi Roll ₹14
 
 ---
 
+## Live on Vercel
+
+| Vercel project | What it runs | Settings |
+|---|---|---|
+| `campusloop` | the website, https://campusloop-sable.vercel.app | Root Directory `campusloop-frontend`, variable `NEXT_PUBLIC_API_URL` = the backend address, with no `/` at the end |
+| `campusloop-api` | this backend, https://campusloop-api-nu.vercel.app | Root Directory empty, variables `ENV=demo`, `DEMO_CLOCK_START=21:16`, `ML_MODE=local`, `SWIGGY_MODE=mock`, `DATABASE_URL=sqlite:////tmp/campusloop.db`, `JOB_TOKEN` |
+
+Every push to `main` redeploys both. After changing a variable, redeploy for it to take effect.
+
+* The demo database is a temporary file, so orders and changes reset when Vercel restarts the backend, and two busy copies of the backend
+  don't share data. For lasting data, set `DATABASE_URL` to a Postgres database.
+* PyTorch is too big for this setup, so online the dish picks use popularity instead of SASRec. Flash Deals and Community Orders use the LightGBM models as normal.
+* For real AI replies, add `GROQ_API_KEY` to `campusloop-api` in Vercel. Never put keys in this repo.
+
+`render.yaml` runs the same backend on Render instead (New → Blueprint → this repo).
+
+---
+
 ## Architecture
 
 ```

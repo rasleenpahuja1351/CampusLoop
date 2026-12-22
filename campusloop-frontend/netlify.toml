@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Set NEXT_PUBLIC_API_URL in Netlify > Site settings > Environment variables
+  # to your Render API, e.g. https://campusloop-api.onrender.com

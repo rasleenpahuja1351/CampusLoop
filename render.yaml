@@ -1,4 +1,5 @@
-# Render Blueprint: free web service for the API. Connect the repo in Render > Blueprints.
+# Render Blueprint: free web service for the API. In Render: New > Blueprint > pick this repo.
+# Works with no keys. The free plan has no permanent disk, so the demo data starts fresh after each restart.
 services:
   - type: web
     name: campusloop-api
@@ -9,35 +10,17 @@ services:
     envVars:
       - key: ENV
         value: demo
+      - key: DEMO_CLOCK_START
+        value: "21:16"         # Flash Deals are live from the first page load
       - key: ML_MODE
-        value: remote          # SASRec/LightGBM run on the Hugging Face Space; free Render RAM is 512 MB
-      - key: DATABASE_URL
-        sync: false
-      - key: SUPABASE_URL
-        sync: false
-      - key: SUPABASE_SERVICE_ROLE_KEY
-        sync: false
-      - key: GROQ_API_KEY
-        sync: false
-      - key: GEMINI_API_KEY
-        sync: false
-      - key: ML_SERVICE_URL
-        sync: false
-      - key: ML_SERVICE_TOKEN
-        sync: false
-      - key: RAZORPAY_KEY_ID
-        sync: false
-      - key: RAZORPAY_KEY_SECRET
-        sync: false
-      - key: RAZORPAY_WEBHOOK_SECRET
-        sync: false
-      - key: JOB_TOKEN
-        generateValue: true
-      - key: TOKEN_ENC_KEY
-        sync: false
-      - key: PUBLIC_WEB_URL
-        sync: false
-      - key: SWIGGY_OAUTH_REDIRECT_URI
-        sync: false
+        value: local           # LightGBM runs inside the API; set to remote with ML_SERVICE_URL for a HF Space
+      - key: SWIGGY_MODE
+        value: mock
       - key: ALLOW_REAL_ORDERS
         value: "false"
+      - key: JOB_TOKEN
+        generateValue: true
+# Optional, add later in Render > Environment (see .env.example). Never put keys in this repo.
+# GROQ_API_KEY (real AI replies), DATABASE_URL, SUPABASE_URL,
+# SUPABASE_SERVICE_ROLE_KEY, GEMINI_API_KEY, ML_SERVICE_URL, ML_SERVICE_TOKEN, RAZORPAY_KEY_ID,
+# RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, TOKEN_ENC_KEY, PUBLIC_WEB_URL, SWIGGY_OAUTH_REDIRECT_URI

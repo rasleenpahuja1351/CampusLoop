@@ -1,0 +1,9 @@
+{
+  "name": "Swiggy CampusLoop",
+  "short_name": "CampusLoop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F6F8",
+  "theme_color": "#FC8019",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
